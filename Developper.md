@@ -24,4 +24,6 @@
 
 # Unpack My Game
 ## Development notes
- * Platform paths use a class and balises
+### Cores:
+ * LauchBoxAdapt: 
+   - Platform paths used  a class and balises
