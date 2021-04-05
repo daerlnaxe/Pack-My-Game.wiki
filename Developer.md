@@ -24,6 +24,3 @@
 
 # Unpack My Game
 ## Development notes
-### Cores:
- * LauchBoxAdapt: 
-   - Platform paths used  a class and balises 
