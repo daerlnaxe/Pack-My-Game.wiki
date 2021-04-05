@@ -4,7 +4,7 @@
   * Normalement les roms, manuels, musics et vidéos ont une gestion à part et sont considérés comme répertoire spéciaux. 
 
 ### Todo:
-[ ] (Vérifier pour la copie des thèmes vidéos)
+ - [ ] (Vérifier pour la copie des thèmes vidéos)
 
 
 # UnPack My Game:
