@@ -26,4 +26,4 @@
 ## Development notes
 ### Cores:
  * LauchBoxAdapt: 
-   - Platform paths used  a class and balises
+   - Platform paths used  a class and balises 
