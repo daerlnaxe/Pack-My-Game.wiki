@@ -1,1 +1,1 @@
-[Home](https://github.com/daerlnaxe/Pack-My-Game/wiki)
+[Home/Accueil](https://github.com/daerlnaxe/Pack-My-Game/wiki)
