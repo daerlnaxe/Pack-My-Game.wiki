@@ -1,10 +1,13 @@
 # Pack My Game:
 ### 
 - Platform: On utilise une classe pour les chemins.
-  * Normalement les roms, manuels, musics et vidéos ont une gestion à part et sont considérés comme répertoire spéciaux. 
+  * Normalement les roms, manuels, musics et vidéos ont une gestion à part et sont considérés comme répertoire spéciaux.
+  * Les répertoires spéciaux conservent la structure, on verra pour la suite, LaunchBox utilisant thème vidéo pour le moment on va faire ainsi.
+ 
 
 ### Todo:
- - [ ] (Vérifier pour la copie des thèmes vidéos)
+ - [x] (Vérifier pour la copie des thèmes vidéos)
+ - [ ] Il faudrait que la copie spécifique aille regarder le dossier pour voir s'il existe et s'il y a du contenu, PUIS voir dans le dossier de la plateforme. On peut récupérer ainsi beaucoup plus de fichiers au lieu de faire un ou.
 
 
 # UnPack My Game:
