@@ -4,10 +4,10 @@
  * .netCore 3.1
 
 ## Dependances (04/04/2021):
- * DxPath (.net framework 4.8)
- * DxTBoxCore (.net core 3.1)
- * HashCalc (.net standard 2.1)
- * Hermes (.net standard 2.1)
- * LaunchBoxXML (.net standard 2.1)
- * SevenZip (Markovtsev Vadim) - compiled with framework 4.8
- * DotNetZip (Henrik/Dino Chiesa)
+ * DxPath _(.net framework 4.8)_
+ * DxTBoxCore _(.net core 3.1)_
+ * HashCalc _(.net standard 2.1)_
+ * Hermes _(.net standard 2.1)_
+ * LaunchBoxXML _(.net standard 2.1)_
+ * SevenZip (Markovtsev Vadim) _- compiled with framework 4.8_
+ * DotNetZip (Henrik/Dino Chiesa) _- Nugget 1.15_
