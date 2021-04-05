@@ -3,4 +3,4 @@
    * [Unpack My Game](https://github.com/daerlnaxe/Pack-My-Game/wiki/UnPack-My-Game-(En))
  - Sommaire (French)
 
-[Notes personnelles / Personal Notes](https://github.com/daerlnaxe/Pack-My-Game/wiki/UnPack-My-Game-(En))
+[Notes personnelles / Personal Notes](https://github.com/daerlnaxe/Pack-My-Game/wiki/Notes-personnelles---Personal-notes)
