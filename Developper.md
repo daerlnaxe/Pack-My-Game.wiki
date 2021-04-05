@@ -9,5 +9,5 @@
  * HashCalc
  * Hermes
  * LaunchBoxXML
- * SevenZip (Markovtsev Vadim)
+ * SevenZip (Markovtsev Vadim) - updated to framework 4.8
  * DotNetZip (Henrik/Dino Chiesa)
