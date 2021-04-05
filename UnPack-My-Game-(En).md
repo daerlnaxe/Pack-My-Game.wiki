@@ -5,5 +5,3 @@
 ### Notes:
  - Backup platform before to modify into 'Backup' folder until 100 copies then REWRITE FIRST after.
 
-### Todo:
- - [ ] Rewrite oldest backup file.
