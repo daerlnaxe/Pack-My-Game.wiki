@@ -12,3 +12,7 @@
  * LauchBoxAdapt: 
    - Platform: on utilise une classe pour les chemins, peut poser problème mais peu de chances de trop évoluer.
    - Sachant qu'on va adapter le nom de la plateforme / les paths divers => EBGame sera utilisé.
+
+
+# LaunchBox XML:
+ * Sachant que les balises peuvent être parfois modifiées on va rester sur un système basé sur un switch car ça permet plus de souplesse.
