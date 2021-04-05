@@ -21,9 +21,23 @@
    - Injection des jeux réalisée par sérialisation.
    - Injection des applications additionnelles réalisée avec XElement.
    - Injection des custom field réalisée avec xelement.
- * LaunchBoxEB:
 
- - [ ] Réfléchir pour LaunchBoxAdapt si on continue de copier à la racine ou bien si on met les jeux dans un dossier portant le nom du jeu (plutôt séduit par l'option 2) 
+ * LaunchBoxEB:
+   - On passe par une class LBGame basée sur la lecture d'EBGame car il y a définition de tous les chemins dedans (en théorie).
+    
+  - [ ] Mettre une fonction de retrait de jeu si présence
+  - [ ] En profiter pour renommer et dissocier la méthode de sorte d'avoir un retrait de jeu/AdditionnalApp/CustomField
+  - [ ] Réfléchir pour LaunchBoxAdapt si on continue de copier à la racine ou bien si on met les jeux dans un dossier portant le nom du jeu (plutôt séduit par l'option 2) 
+  - [ ] Très probable que depuis les dernières modifications de l'xml il faille lire en plusieurs fois les addapp et les custom field.
+  - [ ] Très probable que depuis les dernières modifications de l'xml il faille injecter en plusieurs fois pour les addapp et les custom field.
+  - [ ] Vérifier si le fichier de platform cible n'est pas déjà présent et selon le sauvegarder.
+ 
+ * LaunchBoxTB:
+  - On va passer sans class avec des injections complètes directement le TB + directement la plateforme.
+  - l'utilisateur doit il impérativement être sur de tous les paths ? 
+  - Serait il intéressant de créer un système de concordance ? 
+  - Une autre solution réside par dissocier l'ajout direct de la machine, en vérifiant qu'elle n'existe pas déjà, puis de laisser faire l'utilisateur qui aura donc le choix entre EB / TB / LaunchboxAdapt.
+  - Réfléchir à tout cela car l'utilisation de true backup serait avantageuse pour garantir une copie verbatim.
 
 
 # LaunchBox XML:
