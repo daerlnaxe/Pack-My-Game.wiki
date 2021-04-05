@@ -6,7 +6,7 @@ Welcome to the Pack-My-Game wiki!
 - UnPack-My-Game: Work In Progess (some little bugs to remove)
 
 ### Wiki:
-- English Version
+- [English Version](https://github.com/daerlnaxe/Pack-My-Game/wiki/Pack-My-Game-(En))
 - Version Française
 
 ### Screenshots
