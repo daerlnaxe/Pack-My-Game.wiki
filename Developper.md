@@ -1,3 +1,12 @@
+# Common
+### Notes: 
+ * TBGame: verbatim²
+ * EBGame: use the lbGame class that try to follow the plugin from LaunchBox
+ * TBPlatform: verbatim²
+
+² no class used
+
+
 # Pack My Game
 ## Language (05/04/2021):
  * WPF
@@ -11,6 +20,7 @@
  * LaunchBoxXML - _(.net standard 2.1)_
  * SevenZip (Markovtsev Vadim) - _compiled with framework 4.8_
  * DotNetZip (Henrik/Dino Chiesa) - _Nugget 1.15_
+
 
 # Unpack My Game
 ## Development notes
