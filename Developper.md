@@ -11,3 +11,7 @@
  * LaunchBoxXML - _(.net standard 2.1)_
  * SevenZip (Markovtsev Vadim) - _compiled with framework 4.8_
  * DotNetZip (Henrik/Dino Chiesa) - _Nugget 1.15_
+
+# Unpack My Game
+## Development notes
+ * Platform paths use a class and balises
