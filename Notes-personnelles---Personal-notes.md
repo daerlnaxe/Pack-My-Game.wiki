@@ -19,7 +19,7 @@
    - Injection des applications additionnelles réalisée avec XElement.
    - Injection des custom field réalisée avec xelement.
 
-
+ - [ ] Réfléchir pour LaunchBoxAdapt si on continue de copier à la racine ou bien si on met les jeux dans un dossier portant le nom du jeu (plutôt séduit par l'option 2) 
 
 # LaunchBox XML:
  * Sachant que les balises peuvent être parfois modifiées on va rester sur un système basé sur un switch car ça permet plus de souplesse, entre les anciennes sauvegardes et les nouvelles.
