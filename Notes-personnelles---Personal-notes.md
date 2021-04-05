@@ -11,3 +11,4 @@
 ### Cores:
  * LauchBoxAdapt: 
    - Platform: on utilise une classe pour les chemins, peut poser problème mais peu de chances de trop évoluer.
+   - Sachant qu'on va adapter le nom de la plateforme / les paths divers => EBGame sera utilisé.
