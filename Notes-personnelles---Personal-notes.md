@@ -19,6 +19,7 @@
    - Sachant qu'on va adapter le nom de la plateforme / les paths divers => EBGame sera utilisé.
    - Retrait du jeu si présence (avec demande, commun)
    - Injection des jeux réalisée par ~~sérialisation~~ (Methode par réflexion utilisant les contrats xml).
+      * Les types int? sont passés si c'est null sinon LaunchBox plante.
    - Injection des applications additionnelles réalisée avec XElement.
    - Injection des custom field réalisée avec xelement.
    - On peut envoyer le jeu dans un dossier au nom du jeu (par exemple) lorsqu'on a la fenêtre indiquant les dossiers cibles.
