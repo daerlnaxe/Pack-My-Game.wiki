@@ -17,17 +17,18 @@
  * LauchBoxAdapt:  
    - Platform: on utilise une classe pour les chemins, peut poser problème mais peu de chances de trop évoluer.
    - Sachant qu'on va adapter le nom de la plateforme / les paths divers => EBGame sera utilisé.
-   - Retrait du jeu si présence
+   - Retrait du jeu si présence (avec demande, commun)
    - Injection des jeux réalisée par sérialisation.
    - Injection des applications additionnelles réalisée avec XElement.
    - Injection des custom field réalisée avec xelement.
+   - On peut envoyer le jeu dans un dossier au nom du jeu (par exemple) lorsqu'on a la fenêtre indiquant les dossiers cibles.
 
  * LaunchBoxEB:
    - On passe par une class LBGame basée sur la lecture d'EBGame car il y a définition de tous les chemins dedans (en théorie).
+   - Retrait du jeu si présence avec demande (commun avec LaunchBoxAdapt)
     
-  - [ ] Mettre une fonction de retrait de jeu si présence
+
   - [ ] En profiter pour renommer et dissocier la méthode de sorte d'avoir un retrait de jeu/AdditionnalApp/CustomField
-  - [ ] Réfléchir pour LaunchBoxAdapt si on continue de copier à la racine ou bien si on met les jeux dans un dossier portant le nom du jeu (plutôt séduit par l'option 2) 
   - [ ] Très probable que depuis les dernières modifications de l'xml il faille lire en plusieurs fois les addapp et les custom field.
   - [ ] Très probable que depuis les dernières modifications de l'xml il faille injecter en plusieurs fois pour les addapp et les custom field.
   - [ ] Vérifier si le fichier de platform cible n'est pas déjà présent et selon le sauvegarder.
