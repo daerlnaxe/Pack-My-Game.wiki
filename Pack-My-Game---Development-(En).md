@@ -7,3 +7,4 @@
  - [ ] L'annulation de la tâche n'arrête pas la compression
  - [ ] Vérifier que l'annulation de la tâche arrête les copies
  - [ ] Améliorer l'affichage de la progression totale.
+ - [ ] Voir pour supporter AlternateName
