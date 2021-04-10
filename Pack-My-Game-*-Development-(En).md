@@ -12,7 +12,4 @@
  - [BugFix] Correction for error after 7zip compression (new DxTBoxCore version, work in progress too)
  - [BugFix] A lot ... 
 
-### TODO:
- - [ ] L'annulation de la tâche n'arrête pas la compression zip.
- - [ ] Vérifier que l'annulation de la tâche arrête les copies
- - [ ] Améliorer l'affichage de la progression totale.
+
