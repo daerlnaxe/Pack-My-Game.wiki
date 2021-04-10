@@ -4,6 +4,8 @@
  - [Feature] New file 'DPGame.json' to help to unpack after, help to know what the default files are for Launchbox.
  - [Feature] Theme videos are supported.
  - [Feature] AlternateName tags are supported.
+ - [Feature] Verification of files link without pack.
+ - [Feature] Extraction of default file without need a package (Relative links are made considerating the working directory, can be injected in pack previously made).
  - [Modified] Get default files + files found by algorithm instead of use only default files.
  - [Modified] Result window stop allowing deletion of default files.
  - [BugFix] Correction for md5 hash file (keep extension of the calculated file)
