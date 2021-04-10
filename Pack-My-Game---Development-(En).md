@@ -11,9 +11,6 @@
  - [BugFix] A lot ... 
 
 ### TODO:
- - [x] (Vérifier pour la copie des thèmes vidéos)
- - [x] Il faudrait que la copie spécifique aille regarder le dossier pour voir s'il existe et s'il y a du contenu, PUIS voir dans le dossier de la plateforme. On peut récupérer ainsi beaucoup plus de fichiers au lieu de faire un ou.
- - [x] Stopping the 7zip compression is correctly managed.
- - [ ] L'annulation de la tâche n'arrête pas la compression
+ - [ ] L'annulation de la tâche n'arrête pas la compression zip.
  - [ ] Vérifier que l'annulation de la tâche arrête les copies
  - [ ] Améliorer l'affichage de la progression totale.
