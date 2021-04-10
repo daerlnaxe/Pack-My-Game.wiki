@@ -24,7 +24,7 @@
  - [ ] Améliorer l'affichage de la progression totale.
  - [ ] Il faut séparer le contrôle des links, null ne casse pas, lien cassé si.
  - [ ] Passer les cases pour la compression sur la page où l'on choisit le level de compression
- - [ ] Crash, choisi plateforme + game => configuration => retour à la page => process (crash) 
+ - [ ] Crash, choisi plateforme + game => configuration => retour à la page => process (crash). Cause: la plateforme n'est plus sélectionnée alors que les jeux si. 
 
 
 # UnPack My Game:
