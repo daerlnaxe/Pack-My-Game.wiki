@@ -47,6 +47,10 @@
   - Une autre solution réside par dissocier l'ajout direct de la machine, en vérifiant qu'elle n'existe pas déjà, puis de laisser faire l'utilisateur qui aura donc le choix entre EB / TB / LaunchboxAdapt.
   - Réfléchir à tout cela car l'utilisation de true backup serait avantageuse pour garantir une copie verbatim.
 
+# Common PMG:
+ * Partie commune, dissociée du reste.
+ * Divers containers de type Game selon les utilisations (système modulaire)
+ * GamePaths sert pour stocker les liens par défaut d'un jeu dans LaunchBox (par exemple les vidéos, les manuels, les musiques... )
 
 # LaunchBox XML:
  * Sachant que les balises peuvent être parfois modifiées on va rester sur un système basé sur un switch car ça permet plus de souplesse, entre les anciennes sauvegardes et les nouvelles.
