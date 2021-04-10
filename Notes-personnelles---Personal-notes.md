@@ -23,6 +23,9 @@
  - [ ] Vérifier que l'annulation de la tâche arrête les copies
  - [ ] Améliorer l'affichage de la progression totale.
  - [ ] Il faut séparer le contrôle des links, null ne casse pas, lien cassé si.
+ - [ ] Passer les cases pour la compression sur la page où l'on choisit le level de compression
+ - [ ] Crash, choisi une liste je crois => configuration => process (crash) 
+
 
 # UnPack My Game:
 ### Cores:
