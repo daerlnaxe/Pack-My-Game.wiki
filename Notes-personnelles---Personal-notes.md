@@ -1,5 +1,9 @@
 # Pack My Game:
-### 
+## 
+- Extraction des liens par défaut (musique, vidéos...) possible sans packer.
+- Vérification de l'état des liens d'un ou plusieurs jeux, sans packer.
+##
+- Vérification dès le début de l'état des liens du jeu.
 - EBGame et TBGame sont verbatim, EBGame modifie juste les balises nécessaires.
 - GamePaths suit les fichiers par défaut
 - GamePathsExt conserve en plus la liste des fichiers trouvés, avec leur lien réel.
