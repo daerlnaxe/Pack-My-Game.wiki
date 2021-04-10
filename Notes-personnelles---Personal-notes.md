@@ -1,12 +1,16 @@
 # Pack My Game:
 ### 
+- EBGame et TBGame sont verbatim, EBGame modifie juste les balises nécessaires.
+- GamePaths suit les fichiers par défaut
+- GamePathsExt conserve en plus la liste des fichiers trouvés, avec leur lien réel.
+- La copie vérifie toujours que le répertoire de travail est  bien dans le lien donné, renvoie une erreur managé hors du pack du jeu
 - Platform: On utilise une classe pour les chemins.
   * Normalement les roms, manuels, musics et vidéos ont une gestion à part et sont considérés comme répertoire spéciaux.
   * Les répertoires spéciaux conservent la structure, on verra pour la suite, LaunchBox utilisant thème vidéo pour le moment on va faire ainsi.
   * Les répertoires spéciaux récupèrent ce qui est laissé en lien dans les balises + ce qui est trouvé en fouillant dans le répertoire plateforme (doublons levés)
 - Structure: 
   * A part pour les fichiers roms conserve la structure si nécessaire. 
-
+- 
 
 # UnPack My Game:
 ### Cores:
