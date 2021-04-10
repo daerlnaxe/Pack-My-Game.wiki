@@ -4,6 +4,7 @@
 - GamePaths suit les fichiers par défaut
 - GamePathsExt conserve en plus la liste des fichiers trouvés, avec leur lien réel.
 - La copie vérifie toujours que le répertoire de travail est  bien dans le lien donné, renvoie une erreur managé hors du pack du jeu
+- Treeview ... (A compléter)
 - Platform: On utilise une classe pour les chemins.
   * Normalement les roms, manuels, musics et vidéos ont une gestion à part et sont considérés comme répertoire spéciaux.
   * Les répertoires spéciaux conservent la structure, on verra pour la suite, LaunchBox utilisant thème vidéo pour le moment on va faire ainsi.
