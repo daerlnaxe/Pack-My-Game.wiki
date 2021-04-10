@@ -61,6 +61,8 @@
   
 
   - [ ] En profiter pour renommer et dissocier la méthode de sorte d'avoir un retrait de jeu/AdditionnalApp/CustomField
+  - [ ] Améliorer la fenêtre de choix de fichier pour permettre une sélection multiple
+  - [ ] DPGame maker: changer l'open file dialog par une fenêtre wpf de choix multiple
  
  * LaunchBoxTB:
   - On va passer sans class avec des injections complètes directement le TB + directement la plateforme.
