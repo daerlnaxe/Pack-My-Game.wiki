@@ -29,6 +29,13 @@
 
 
 # UnPack My Game:
+### Reprise à zéro des Core:
+ * Les Cores doivent vérifier que la plateforme du jeu et celle de destination sont les mêmes.
+   - C'est le cas.
+   - Injection via un fichier
+   - Changement du nom de la plateforme pour le jeu
+   - Brut ? (pas fan)
+
 ### Cores:
  * Les copies sont faites depuis les dossiers en fonction des dossiers désignés.
  * LaunchboxAdapt: change les chemins dans les données des roms, et copie dans les répertoires définis dans les données de l'application LaunchBox installée.
