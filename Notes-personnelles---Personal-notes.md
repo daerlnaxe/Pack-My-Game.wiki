@@ -32,7 +32,7 @@
 ### Reprise à zéro des Core:
  * Les Cores doivent vérifier que la plateforme du jeu et celle de destination sont les mêmes.
    - C'est le cas.
-   - Injection via un fichier
+   - Injection via un fichier (fait)
    - Changement du nom de la plateforme pour le jeu
    - Brut ? (pas fan)
 
@@ -67,6 +67,7 @@
       * [ ] Gauche agit sur droite.
       * [ ] Droite n'agit pas sur gauche, juste indiqué en survol où l'on est.
   - [ ] DPGame maker: changer l'open file dialog par une fenêtre wpf de choix multiple
+  - [ ] l'injection de plateforme doit inclure une fonction de vérification des paths avant !
  
  * LaunchBoxTB:
   - On va passer sans class avec des injections complètes directement le TB + directement la plateforme.
