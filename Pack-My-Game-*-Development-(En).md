@@ -1,4 +1,19 @@
 ## Versions:
+### 21/04/2021
+ * Common PMG:
+  - Common library between programs.
+  - Work In Progess (some little bugs to remove) and some add from pack & unpack .
+ * Pack_My_Game:  
+  - A lot of changes around a new file that will be used between pack and unpack: DPGame.json.
+  - Possibility to just write the DPGame.json from PackMyGame
+  - Control links before to pack and signal if they are broken (will evolute to be more useful)
+  - Rewriting program to be more clear prepare files/modif files/ copy files
+  - Program externalize copy and md5 calculat?ing?
+  - New changes with copy/md5calc/zip/sevenzip, i merged some things and reduced signal progression to increase speed for this algorithms (very efficient)
+  - Coming soon some new features and some old from the Form version of Pack My Game.
+  - Backup a machine to xml file.
+
+
 ### 2.0.0.1 (Work in progress)
  - Big rewritting, split for select files and copy them.
  - [Feature] New file 'DPGame.json' to help to unpack after, help to know what the default files are for Launchbox.
