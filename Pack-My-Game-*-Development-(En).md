@@ -28,6 +28,9 @@
 Some new modifications will come next days but i made the most important. It was a lot of work, really. I need to clean files, try to reproduce some conditions to test if there is no more bugs. I need to translate some part missing. Perhaps i will add a "report bug" part to help people to inform me (with a warning before to inform user) and a "confidential option" to erase path in EBGame and TBGame.
 
 
+***
+
+
 ### 2.0.0.1 (Work in progress)
  - Big rewritting, split for select files and copy them.
  - [Feature] New file 'DPGame.json' to help to unpack after, help to know what the default files are for Launchbox.
