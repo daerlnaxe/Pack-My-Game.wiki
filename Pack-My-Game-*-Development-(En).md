@@ -1,10 +1,10 @@
 ## Versions:
 ### 21/04/2021 
- * Common PMG (Alpha):
+ * Common PMG (Alpha)1.0.0.1:
    - Common library between programs.
    - Work In Progess (some little bugs to remove) and some add from pack & unpack .
 
- * Pack_My_Game (Alpha):  
+ * Pack_My_Game (Alpha) 2.0.0.2:  
    - A lot of changes around a new file that will be used between pack and unpack: DPGame.json.
    - Possibility to just write the DPGame.json from PackMyGame
    - Control links before to pack and signal if they are broken (will evolute to be more useful)
@@ -14,7 +14,7 @@
    - Coming soon some new features and some old from the Form version of Pack My Game.
    - Backup a machine to xml file.
 
- * Unpack My Game (Alpha):
+ * Unpack My Game (Alpha) 1.0.1.0:
    - Rewriting program to use DPGame.json (it traces default files + default app and additionnal apps)
    - Depacking will depack ALL games before to begin copy and injection, if you use the program with several games you wan leave until it finished.
    - Algorithm is splitted to allow to the user to continue if something go wrong.
