@@ -1,9 +1,9 @@
 Welcome to the Pack-My-Game wiki!
 
-### Current Versions (05/04/2021):
-- Pack-My-Game: 2.0.0.0 (alpha but minor bugs, see previous versions in winforms for beta)
-- LaunchBox XML: 1.0.0.0
-- UnPack-My-Game: Work In Progess (some little bugs to remove)
+### Current Versions (21/04/2021):
+- Pack-My-Game: Alpha 2.0.0.1 
+- Common PMG: XML: Alpha 1.0.0.1
+- UnPack-My-Game: Alpha 1.0.1.0
 
 ### Wiki:
 - [Summary](https://github.com/daerlnaxe/Pack-My-Game/wiki/Pack-My-Game-(En)) (English)
