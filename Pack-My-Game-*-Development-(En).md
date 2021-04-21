@@ -23,6 +23,9 @@
    - Backup platforms.xml + "machine".xml in "Backup" folder, you have 100 copies before it blocks on the 00.xml version. 
    - You can inject a machine by using an xml file (see pack my game to have this file).
    - Need to finish part made to signal progression to user + log.
+ 
+
+Some new modifications will come next days but i made the most important. It was a lot of work, really. I need to clean files, try to reproduce some conditions to test if there is no more bugs. I need to translate some part missing. Perhaps i will add a "report bug" part to help people to inform me (with a warning before to inform user) and a "confidential option" to erase path in EBGame and TBGame.
 
 
 ### 2.0.0.1 (Work in progress)
