@@ -1,17 +1,28 @@
 ## Versions:
-### 21/04/2021
- * Common PMG:
-  - Common library between programs.
-  - Work In Progess (some little bugs to remove) and some add from pack & unpack .
- * Pack_My_Game:  
-  - A lot of changes around a new file that will be used between pack and unpack: DPGame.json.
-  - Possibility to just write the DPGame.json from PackMyGame
-  - Control links before to pack and signal if they are broken (will evolute to be more useful)
-  - Rewriting program to be more clear prepare files/modif files/ copy files
-  - Program externalize copy and md5 calculat?ing?
-  - New changes with copy/md5calc/zip/sevenzip, i merged some things and reduced signal progression to increase speed for this algorithms (very efficient)
-  - Coming soon some new features and some old from the Form version of Pack My Game.
-  - Backup a machine to xml file.
+### 21/04/2021 
+ * Common PMG (Alpha):
+   - Common library between programs.
+   - Work In Progess (some little bugs to remove) and some add from pack & unpack .
+
+ * Pack_My_Game (Alpha):  
+   - A lot of changes around a new file that will be used between pack and unpack: DPGame.json.
+   - Possibility to just write the DPGame.json from PackMyGame
+   - Control links before to pack and signal if they are broken (will evolute to be more useful)
+   - Rewriting program to be more clear prepare files/modif files/ copy files
+   - Program externalize copy and md5 calculat?ing?
+   - New changes with copy/md5calc/zip/sevenzip, i merged some things and reduced signal progression to increase speed for this algorithms (very efficient)
+   - Coming soon some new features and some old from the Form version of Pack My Game.
+   - Backup a machine to xml file.
+
+ * Unpack My Game (Alpha):
+   - Rewriting program to use DPGame.json (it traces default files + default app and additionnal apps)
+   - Depacking will depack ALL games before to begin copy and injection, if you use the program with several games you wan leave until it finished.
+   - Algorithm is splitted to allow to the user to continue if something go wrong.
+   - Possibility to create a DPGame.Json if needed during injection, but also with a dedicated part. You can do it with some zip/sevenzip/folders, i made this because people that used Pack My Game will not have the DPGame.Json. You can edit new, you can have an help because it will read EBGame.xml and TBGame.xml and try to find which one are the default files. 
+   - New Core for Launchbox uses DPGame.Json to inject games with the new path needed, it will use the launchbox paths.
+   - Backup platforms.xml + "machine".xml in "Backup" folder, you have 100 copies before it blocks on the 00.xml version. 
+   - You can inject a machine by using an xml file (see pack my game to have this file).
+   - Need to finish part made to signal progression to user + log.
 
 
 ### 2.0.0.1 (Work in progress)
