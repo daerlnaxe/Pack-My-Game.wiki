@@ -50,6 +50,7 @@
  - General: Log mis en place.
  - General: "Enlever un dossier" sur la page dpgmaker de LaunchBox.
  - DPGCore: backup du fichier concernant la machine
+ - GamePaths : Utilise un xelement plutôt que LBGame;
 
 
 ### Todo
