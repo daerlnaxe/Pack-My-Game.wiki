@@ -49,6 +49,7 @@
  - General: Debug activé sur le mode numéro 2.
  - General: Log mis en place.
  - General: "Enlever un dossier" sur la page dpgmaker de LaunchBox.
+ - DPGCore: backup du fichier concernant la machine
 
 
 ### Todo
