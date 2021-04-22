@@ -39,7 +39,9 @@
 ### Cores:
  * Les copies sont faites depuis les dossiers en fonction des dossiers désignés.
  * Launchbox Core DPG:
-    -  Injection verbatim.
+    - Injection verbatim.
+    - Testé avec une plateforme modifiée
+    - [] Testé avec une plateforme de base (les données sont dans le dossier LaunchBox)
  * LaunchboxAdapt: change les chemins dans les données des roms, et copie dans les répertoires définis dans les données de l'application LaunchBox installée.
  * LaunchBoxEB: Copie exactement comme c'est écrit dans les données du jeu sauvegardé, crée un fichier au nom de la plateforme si nécessaire. Pas de création d'une machine dans les données de LaunchBox qui normalement doit détecter et en créer une.
 
