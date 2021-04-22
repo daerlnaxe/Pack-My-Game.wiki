@@ -29,19 +29,25 @@
 
 
 # UnPack My Game:
-### Reprise à zéro des Core:
+## Reprise à zéro des Core:
  * Les Cores doivent vérifier que la plateforme du jeu et celle de destination sont les mêmes.
    - C'est le cas.
    - Injection via un fichier (fait)
    - Changement du nom de la plateforme pour le jeu
    - Brut ? (pas fan)
 
-### Cores:
+## Cores:
  * Les copies sont faites depuis les dossiers en fonction des dossiers désignés.
- * Launchbox Core DPG:
-    - Injection verbatim.
-    - Testé avec une plateforme modifiée
-    - [ ] Testé avec une plateforme de base (les données sont dans le dossier LaunchBox)
+
+### Launchbox Core DPG:
+ - Injection verbatim.
+ - Testé avec une plateforme modifiée
+ - [ ] Testé avec une plateforme de base (les données sont dans le dossier LaunchBox)
+ - [ ] Nouvelle fenêtre de choix de fichier pour permettre une sélection multiple
+    * [ ] Un menu à gauche
+    * [ ] Une sélection à droite
+    * [ ] Gauche agit sur droite.
+    * [ ] Droite n'agit pas sur gauche, juste indiqué en survol où l'on est.
 
 
  * Correctif
@@ -75,11 +81,7 @@ En cours de modifications
   
 
   - [ ] En profiter pour renommer et dissocier la méthode de sorte d'avoir un retrait de jeu/AdditionnalApp/CustomField
-  - [ ] Nouvelle fenêtre de choix de fichier pour permettre une sélection multiple
-      * [ ] Un menu à gauche
-      * [ ] Une sélection à droite
-      * [ ] Gauche agit sur droite.
-      * [ ] Droite n'agit pas sur gauche, juste indiqué en survol où l'on est.
+
   - [ ] DPGame maker: changer l'open file dialog par une fenêtre wpf de choix multiple
   - [ ] l'injection de plateforme doit inclure une fonction de vérification des paths avant !
  
