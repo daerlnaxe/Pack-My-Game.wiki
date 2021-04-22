@@ -51,6 +51,7 @@
  - General: "Enlever un dossier" sur la page dpgmaker de LaunchBox.
  - DPGCore: backup du fichier concernant la machine
  - GamePaths : Utilise un xelement plutôt que LBGame;
+ - Test pour vérifier si le chemin de launchbox est valable.
 
 
 ### Todo
