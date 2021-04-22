@@ -44,6 +44,10 @@
     - [ ] Testé avec une plateforme de base (les données sont dans le dossier LaunchBox)
     - [ ] Log mis en place
 
+ * Correctif
+    - [ ] Effacement d'un dossier dans la page dpgmaker concernant les dossiers.
+    
+
 ***
 En cours de modifications
 
