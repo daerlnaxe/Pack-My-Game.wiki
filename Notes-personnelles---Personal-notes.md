@@ -38,12 +38,6 @@
 
 ## Cores:
  * Les copies sont faites depuis les dossiers en fonction des dossiers désignés.
-### Général
- - [ ] Nouvelle fenêtre de choix de fichier pour permettre une sélection multiple
-    * [ ] Un menu à gauche
-    * [ ] Une sélection à droite
-    * [ ] Gauche agit sur droite.
-    * [ ] Droite n'agit pas sur gauche, juste indiqué en survol où l'on est.
 
 ### Launchbox Core DPG:
  - Injection verbatim.
@@ -51,11 +45,20 @@
  - [ ] Testé avec une plateforme de base (les données sont dans le dossier LaunchBox)
 
 
- * Correctif
-    - Debug activé sur le mode numéro 2.
-    - Effacement d'un dossier dans la page dpgmaker concernant les dossiers.
-    - Log général mis en place.
+### Correctif
+ - General: Debug activé sur le mode numéro 2.
+ - General: Log mis en place.
+ - General: "Enlever un dossier" sur la page dpgmaker de LaunchBox.
 
+
+### Todo
+ - [ ] General: DPGame maker: changer l'open file dialog par une fenêtre wpf de choix multiple
+ - [ ] General: Nouvelle fenêtre de choix de fichier pour permettre une sélection multiple
+    * [ ] Un menu à gauche
+    * [ ] Une sélection à droite
+    * [ ] Gauche agit sur droite.
+    * [ ] Droite n'agit pas sur gauche, juste indiqué en survol où l'on est.
+ 
 
 # Common PMG:
  * Partie commune, dissociée du reste.
@@ -90,7 +93,6 @@ En cours de modifications
 
   - [ ] En profiter pour renommer et dissocier la méthode de sorte d'avoir un retrait de jeu/AdditionnalApp/CustomField
 
-  - [ ] DPGame maker: changer l'open file dialog par une fenêtre wpf de choix multiple
   - [ ] l'injection de plateforme doit inclure une fonction de vérification des paths avant !
  
  * LaunchBoxTB:
