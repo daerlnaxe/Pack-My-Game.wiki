@@ -52,6 +52,7 @@
  - DPGCore: backup du fichier concernant la machine
  - GamePaths : Utilise un xelement plutôt que LBGame;
  - Test pour vérifier si le chemin de launchbox est valable.
+ - Bug sur les CheatCodes lors de l'examen du dossier 
 
 
 ### Todo
@@ -63,6 +64,7 @@
     * Droite n'agit pas sur gauche, juste indiqué en survol où l'on est.
  - [ ] DPGMaker: Splitter pour faire un new/edit ?
  - [ ] Changement visuel entre les pages pour aider l'utilisateur
+ - [ ] Réfléchir si on doit mettre une sécurité sur tous les dossiers à récupérer
 
 # Common PMG:
  * Partie commune, dissociée du reste.
