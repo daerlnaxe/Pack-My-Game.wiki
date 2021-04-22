@@ -19,7 +19,7 @@
 
 
 ### TODO:
- - [ ] L'annulation de la tâche n'arrête pas la compression zip.
+ - [x] L'annulation de la tâche n'arrête pas la compression zip.
  - [ ] Vérifier que l'annulation de la tâche arrête les copies
  - [ ] Améliorer l'affichage de la progression totale.
  - [ ] Il faut séparer le contrôle des links, null ne casse pas, lien cassé si.
