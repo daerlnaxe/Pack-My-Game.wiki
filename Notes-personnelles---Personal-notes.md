@@ -54,10 +54,10 @@
 ### Todo
  - [ ] General: DPGame maker: changer l'open file dialog par une fenêtre wpf de choix multiple
  - [ ] General: Nouvelle fenêtre de choix de fichier pour permettre une sélection multiple
-    * [ ] Un menu à gauche
-    * [ ] Une sélection à droite
-    * [ ] Gauche agit sur droite.
-    * [ ] Droite n'agit pas sur gauche, juste indiqué en survol où l'on est.
+    * Un menu à gauche
+    * Une sélection à droite
+    * Gauche agit sur droite.
+    * Droite n'agit pas sur gauche, juste indiqué en survol où l'on est.
  - [ ] DPGMaker: Splitter pour faire un new/edit ?
 
 # Common PMG:
