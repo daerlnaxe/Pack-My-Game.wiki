@@ -54,6 +54,7 @@
  - Test pour vérifier si le chemin de launchbox est valable.
  - Bug sur les CheatCodes lors de l'examen du dossier 
  - Correctif fenêtre de configuration au sujet de la sauvegarde des paramètres.
+ - Ajout dans la fenêtre de configuration d'un bouton pour réinitialiser les sous-dossiers en fonction de la sauvegarde.
 
 
 ### Todo
