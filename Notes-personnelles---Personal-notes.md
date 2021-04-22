@@ -59,6 +59,7 @@
     * Gauche agit sur droite.
     * Droite n'agit pas sur gauche, juste indiqué en survol où l'on est.
  - [ ] DPGMaker: Splitter pour faire un new/edit ?
+ - [ ] Changement visuel entre les pages pour aider l'utilisateur
 
 # Common PMG:
  * Partie commune, dissociée du reste.
