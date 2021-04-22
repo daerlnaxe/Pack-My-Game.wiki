@@ -38,16 +38,17 @@
 
 ## Cores:
  * Les copies sont faites depuis les dossiers en fonction des dossiers désignés.
-
-### Launchbox Core DPG:
- - Injection verbatim.
- - Testé avec une plateforme modifiée
- - [ ] Testé avec une plateforme de base (les données sont dans le dossier LaunchBox)
+### Général
  - [ ] Nouvelle fenêtre de choix de fichier pour permettre une sélection multiple
     * [ ] Un menu à gauche
     * [ ] Une sélection à droite
     * [ ] Gauche agit sur droite.
     * [ ] Droite n'agit pas sur gauche, juste indiqué en survol où l'on est.
+
+### Launchbox Core DPG:
+ - Injection verbatim.
+ - Testé avec une plateforme modifiée
+ - [ ] Testé avec une plateforme de base (les données sont dans le dossier LaunchBox)
 
 
  * Correctif
