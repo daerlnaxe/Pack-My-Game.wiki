@@ -42,12 +42,12 @@
     - Injection verbatim.
     - Testé avec une plateforme modifiée
     - [ ] Testé avec une plateforme de base (les données sont dans le dossier LaunchBox)
-    - [ ] Log mis en place
+
 
  * Correctif
     - Debug activé sur le mode numéro 2.
     - Effacement d'un dossier dans la page dpgmaker concernant les dossiers.
-    
+    - Log général mis en place.
 
 ***
 En cours de modifications
