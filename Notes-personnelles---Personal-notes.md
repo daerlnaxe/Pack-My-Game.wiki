@@ -42,7 +42,7 @@
     - Injection verbatim.
     - Testé avec une plateforme modifiée
     - [ ] Testé avec une plateforme de base (les données sont dans le dossier LaunchBox)
-
+    - [ ] Log mis en place
 
 ***
 En cours de modifications
