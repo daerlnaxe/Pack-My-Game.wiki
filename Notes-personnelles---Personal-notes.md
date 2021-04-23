@@ -61,7 +61,7 @@
      * Sécurité pour ne pas sortir du dossier de travail
      * Affichage d'une fenêtre récapitulant l'état de la structure
  - Quelques correctifs sur la bibliothèque de fenêtre externe.
-
+ - Bug fix sur la lecture DPGame, écriture à faire.
 
 ### Todo
  - [ ] General: DPGame maker: changer l'open file dialog par une fenêtre wpf de choix multiple
