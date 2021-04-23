@@ -62,6 +62,7 @@
      * Affichage d'une fenêtre récapitulant l'état de la structure
  - Quelques correctifs sur la bibliothèque de fenêtre externe.
  - Bug fix sur la lecture DPGame, écriture à faire.
+ - Correctif du modèle d'injection de dossiers, mise en place des fonctions remove.
 
 ### Todo
  - [ ] General: DPGame maker: changer l'open file dialog par une fenêtre wpf de choix multiple
@@ -74,14 +75,17 @@
  - [ ] Changement visuel entre les pages pour aider l'utilisateur
  - [ ] Réfléchir si on doit mettre une sécurité sur tous les dossiers à récupérer
 
+
 # Common PMG:
  * Partie commune, dissociée du reste.
  * Divers containers de type Game selon les utilisations (système modulaire)
  * GamePaths sert pour stocker les liens par défaut d'un jeu dans LaunchBox (par exemple les vidéos, les manuels, les musiques... )
  * Sachant que les balises peuvent être parfois modifiées on va rester sur un système basé sur un switch car ça permet plus de souplesse, entre les anciennes sauvegardes et les nouvelles.
 
+
 ### Correctif 
  - XML_Games: Correction sur l'injection de Custom fields.
+ - Modification de la collecte des dossiers de plateforme pour tenir compte de la localisation par défaut des fichiers utilisée par LaunchBox
 
 ***
 En cours de modifications
@@ -109,7 +113,6 @@ En cours de modifications
   
 
   - [ ] En profiter pour renommer et dissocier la méthode de sorte d'avoir un retrait de jeu/AdditionnalApp/CustomField
-
   - [ ] l'injection de plateforme doit inclure une fonction de vérification des paths avant !
  
  * LaunchBoxTB:
