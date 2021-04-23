@@ -80,6 +80,9 @@
  * GamePaths sert pour stocker les liens par défaut d'un jeu dans LaunchBox (par exemple les vidéos, les manuels, les musiques... )
  * Sachant que les balises peuvent être parfois modifiées on va rester sur un système basé sur un switch car ça permet plus de souplesse, entre les anciennes sauvegardes et les nouvelles.
 
+### Correctif 
+ - XML_Games: Correction sur l'injection de Custom fields.
+
 ***
 En cours de modifications
 
