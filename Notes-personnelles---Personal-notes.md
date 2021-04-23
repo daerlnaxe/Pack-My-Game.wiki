@@ -55,6 +55,12 @@
  - Bug sur les CheatCodes lors de l'examen du dossier 
  - Correctif fenêtre de configuration au sujet de la sauvegarde des paramètres.
  - Ajout dans la fenêtre de configuration d'un bouton pour réinitialiser les sous-dossiers en fonction de la sauvegarde.
+ - Mise en place d'un système de vérification de la structure avant le travail.
+     * Possibilité de récupérer le bon dossier sur la partie jeux
+     * Sauvegarde dans les dossiers par défaut
+     * Sécurité pour ne pas sortir du dossier de travail
+     * Affichage d'une fenêtre récapitulant l'état de la structure
+ - Quelques correctifs sur la bibliothèque de fenêtre externe.
 
 
 ### Todo
