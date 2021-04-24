@@ -4,6 +4,8 @@
 - Vérification de l'état des liens d'un ou plusieurs jeux, sans packer.
 - L'ajout de fichiers jeux n'impacte pas DPGame.json, c'est juste pour rajouter des fichiers manquants à packer comme les fichiers additionnels précisés dans un fichier .cue.
 - Abandon de la sélection de la rom par défaut, pourrait induire un utilisateur en erreur s'il l'utilise sur des données différentes des roms.
+- Configuration: ajout du paramétrage possible pour conserver la structure pour chaque catégorie.
+- Correctif sur l'extracteur de DPGame, normalement fonctionnel, conserve la structure et respecte le clone copy.
 
 ##
 - Vérification dès le début de l'état des liens du jeu.
