@@ -2,6 +2,9 @@
 ## 
 - Extraction des liens par défaut (musique, vidéos...) possible sans packer.
 - Vérification de l'état des liens d'un ou plusieurs jeux, sans packer.
+- L'ajout de fichiers jeux n'impacte pas DPGame.json, c'est juste pour rajouter des fichiers manquants à packer comme les fichiers additionnels précisés dans un fichier .cue.
+
+
 ##
 - Vérification dès le début de l'état des liens du jeu.
 - EBGame et TBGame sont verbatim, EBGame modifie juste les balises nécessaires.
@@ -30,6 +33,7 @@
 
 # UnPack My Game:
 ## Reprise à zéro des Core:
+ * Aucun rajout de roms possible, les noms des roms/jeux doivent être spécifiés dans EBGame, TBGame ou bien DPGame.json
  * Les Cores doivent vérifier que la plateforme du jeu et celle de destination sont les mêmes.
    - C'est le cas.
    - Injection via un fichier (fait)
