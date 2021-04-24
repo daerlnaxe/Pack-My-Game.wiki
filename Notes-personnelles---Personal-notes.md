@@ -69,6 +69,7 @@
  - Quelques correctifs sur la bibliothèque de fenêtre externe.
  - Bug fix sur la lecture DPGame, écriture à faire.
  - Correctif du modèle d'injection de dossiers, mise en place des fonctions remove.
+ - Retrait de la fonction permettant la selection de la rom par défaut, la structure XML de Launchbox pourrait amener des problèmes.
 
 ### Todo
  - [ ] General: DPGame maker: changer l'open file dialog par une fenêtre wpf de choix multiple
