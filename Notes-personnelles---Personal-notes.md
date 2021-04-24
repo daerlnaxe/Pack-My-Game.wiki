@@ -64,6 +64,7 @@
      * Sauvegarde dans les dossiers par défaut
      * Sécurité pour ne pas sortir du dossier de travail
      * Affichage d'une fenêtre récapitulant l'état de la structure
+     * Via TBGame ou EBgame, les applications sont traitées différemment des manuels, videos... si le chemin indiqué ne correspond pas on remplace par le fichier trouvé localement qui a le même nom. J'aurais aimé différemment mais ça passe par calculer les sommes des fichiers, vérifier, c'est trop long sachant que de toute façon une fois injecté l'utilisateur peut modifier.
  - Quelques correctifs sur la bibliothèque de fenêtre externe.
  - Bug fix sur la lecture DPGame, écriture à faire.
  - Correctif du modèle d'injection de dossiers, mise en place des fonctions remove.
