@@ -34,6 +34,7 @@
 # UnPack My Game:
 ## Reprise à zéro des Core:
  * Aucun rajout de roms possible, les noms des roms/jeux doivent être spécifiés dans EBGame, TBGame ou bien DPGame.json
+ * Id = ID = unique.
  * Les Cores doivent vérifier que la plateforme du jeu et celle de destination sont les mêmes.
    - C'est le cas.
    - Injection via un fichier (fait)
