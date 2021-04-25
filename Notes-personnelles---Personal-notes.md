@@ -23,6 +23,7 @@
 - Configuration: ajout du paramétrage possible pour conserver la structure pour chaque catégorie.
 - Correctif sur l'extracteur de DPGame, normalement fonctionnel, conserve la structure et respecte le clone copy.
 - Modification de la préparation des jeux pour tenir compte du changement de platform qui renvoie les liens exacts du xml
+- Modification de la préparation des jeux, fenêtre visuelle indiquant à l'utilisateur l'état de tous les chemins et prise en compte de sa décision.
 
 
 ### TODO:
