@@ -73,6 +73,7 @@
  - Correctif du modèle d'injection de dossiers, mise en place des fonctions remove.
  - Retrait de la fonction permettant la selection de la rom par défaut, la structure XML de Launchbox pourrait amener des problèmes.
  - Retrait du ".\" pour les chemins à la racine de LaunchBox
+ - Modification de l'assign target pour tenir compte du fait que la plateforme n'est plus renvoyée avec des dossiers modifiés, mais avec les dossiers relatifs.
 
 ### Todo
  - [ ] General: DPGame maker: changer l'open file dialog par une fenêtre wpf de choix multiple
