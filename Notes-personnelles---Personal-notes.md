@@ -1,11 +1,5 @@
 # Pack My Game:
-## 
-- Extraction des liens par défaut (musique, vidéos...) possible sans packer.
-- Vérification de l'état des liens d'un ou plusieurs jeux, sans packer.
-- L'ajout de fichiers jeux n'impacte pas DPGame.json, c'est juste pour rajouter des fichiers manquants à packer comme les fichiers additionnels précisés dans un fichier .cue.
-- Abandon de la sélection de la rom par défaut, pourrait induire un utilisateur en erreur s'il l'utilise sur des données différentes des roms.
-- Configuration: ajout du paramétrage possible pour conserver la structure pour chaque catégorie.
-- Correctif sur l'extracteur de DPGame, normalement fonctionnel, conserve la structure et respecte le clone copy.
+### Features
 
 ##
 - Vérification dès le début de l'état des liens du jeu.
@@ -20,7 +14,15 @@
   * Les répertoires spéciaux récupèrent ce qui est laissé en lien dans les balises + ce qui est trouvé en fouillant dans le répertoire plateforme (doublons levés)
 - Structure: 
   * A part pour les fichiers roms conserve la structure si nécessaire. 
-- 
+
+### Correctif
+- Extraction des liens par défaut (musique, vidéos...) possible sans packer.
+- Vérification de l'état des liens d'un ou plusieurs jeux, sans packer.
+- L'ajout de fichiers jeux n'impacte pas DPGame.json, c'est juste pour rajouter des fichiers manquants à packer comme les fichiers additionnels précisés dans un fichier .cue.
+- Abandon de la sélection de la rom par défaut, pourrait induire un utilisateur en erreur s'il l'utilise sur des données différentes des roms.
+- Configuration: ajout du paramétrage possible pour conserver la structure pour chaque catégorie.
+- Correctif sur l'extracteur de DPGame, normalement fonctionnel, conserve la structure et respecte le clone copy.
+- Modification de la préparation des jeux pour tenir compte du changement de platform qui renvoie les liens exacts du xml
 
 
 ### TODO:
