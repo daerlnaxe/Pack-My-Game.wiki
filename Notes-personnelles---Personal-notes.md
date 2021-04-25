@@ -74,6 +74,7 @@
  - Retrait de la fonction permettant la selection de la rom par défaut, la structure XML de Launchbox pourrait amener des problèmes.
  - Retrait du ".\" pour les chemins à la racine de LaunchBox
  - Modification de l'assign target pour tenir compte du fait que la plateforme n'est plus renvoyée avec des dossiers modifiés, mais avec les dossiers relatifs.
+ - Prise en compte de l'option pour ne pas injecter les custom fields.
 
 ### Todo
  - [ ] General: DPGame maker: changer l'open file dialog par une fenêtre wpf de choix multiple
@@ -99,7 +100,7 @@
  - ~~Modification de la collecte des dossiers de plateforme pour tenir compte de la localisation par défaut des fichiers utilisée par LaunchBox~~
 
 ***
-En cours de modifications
+Abandonné
 
  * LaunchboxAdapt: change les chemins dans les données des roms, et copie dans les répertoires définis dans les données de l'application LaunchBox installée.
  * LaunchBoxEB: Copie exactement comme c'est écrit dans les données du jeu sauvegardé, crée un fichier au nom de la plateforme si nécessaire. Pas de création d'une machine dans les données de LaunchBox qui normalement doit détecter et en créer une.
