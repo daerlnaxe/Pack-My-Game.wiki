@@ -24,3 +24,6 @@ Welcome to the Pack-My-Game wiki!
 ### [Configuration](https://github.com/daerlnaxe/Pack-My-Game/wiki/Configuration)
 
 ### Developper part
+### Credits:
+ - 7Zip: Igor Pavlov
+ - SevenZip: Markovtsev Vadim
