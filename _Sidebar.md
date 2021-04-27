@@ -10,7 +10,11 @@
  - [Unpack My Game](https://github.com/daerlnaxe/Pack-My-Game/wiki/Unpack-My-Game-*-Development-(En))
 
 
-## Sommaire (French)
+<detail>
+  <summary><h2>Sommaire (French)</h2></summary>
+  <h3>Help</h3>
+</details>
+ Sommaire (French)
 ### Help
  - [Pack My Game](https://github.com/daerlnaxe/Pack-My-Game/wiki/Pack-My-Game-*-Help-(FR))
 
