@@ -1,1 +1,29 @@
-.
+## Versions:
+### 21/04/2021 
+ * Common PMG (Alpha)1.0.0.1:
+   - Library commune entre les programmes.
+   - Work In Progress (quelques bugs à enlever) et quelques ajouts de pack et unpack.
+
+ * Pack_My_Game (Alpha) 2.0.0.2:  
+   - Beaucoup de changements autours d'un nouveau fichier qui sera utilisé entre pack et unpack: DPGame.json.
+   - Possibilité de seulement écrire le DPGame.json depuis PackMyGame
+   - Contrôle les liens avant de packer et signale s'ils sont cassés (évoluera pour être plus pratique)
+   - Réécriture du programme pour être plus clair, préparation des fichiers/modif/copie
+   - Le programme externalise la copie et le calcul md5
+   - Nouvelles modifications sur copy/md5calc/zip/sevenzip, j'ai amalgamé certaines choses et réduit le signalement de la progression pour augmenter la vitesse des algorithmes (très efficace)
+   - Copie une plateforme vers un fichier xml.
+
+***
+
+### 2.0.0.1
+ - Grosse réécriture, séparation pour récupérer les fichiers puis les copier.
+ - [Fonctionnalité] New file 'DPGame.json' to help to unpack after, help to know what the default files are for Launchbox.
+ - [Fonctionnalité] Theme videos est supporté.
+ - [Fonctionnalité] AlternateName tags sont supportés.
+ - [Fonctionnalité] Verification des liens de fichiers sans avoir besoin de packer.
+ - [Fonctionnalité] Extraction des fichiers par défaut sans avoir besoin de packer (Les liens relatifs sont faits en relation avec le répertoire de travail, peut être injecté dans un pack précédemment fait).
+ - [Modifcation] Récupère les fichiers par défaut + les fichiers trouvés par l'algorithme au lieu de ne récupérer que les fichiers par défaut.
+ - [Modification] La fenêtre de résultat n'autorise plus l'effacement des fichiers par défaut.
+ - [BugFix] Correction pour le fichier md5 de hachage (conserve l'extension du fichier calculé)
+ - [BugFix] Correction pour l'erreur après la compression 7zip (nouvalle version de DxTBoxCore à venir, work in progress également)
+ - [BugFix] Un paquet ... 
