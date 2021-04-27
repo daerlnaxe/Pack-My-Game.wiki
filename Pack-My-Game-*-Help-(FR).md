@@ -10,7 +10,7 @@ Cette fonctionnalité va extraire les fichiers par défaut écrits dans le fichi
  - TOUS vos liens doivent être vérifiés avant bien entendu.
  - Si la balise "Path" est vide, vérifiez si vos chemins sont bons.
 
-## Generated files:
+## Fichiers générés:
  - NBGame.xml: sauvegarde ~verbatim des données pour un jeu avec le chemin des fichiers remplacé par le nom des fichiers (ne montre pas vos chemins personnels).
  - DPGame.json: utilisé avec unpack my game, c'est comme une photo de vos fichiers mais relatif au pack lui même(jeu par défaut, manuel par défaut, ...). 
  - TBGame.xml: sauvegarde verbatim des données pour un jeu (optionnel)
