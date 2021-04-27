@@ -10,9 +10,7 @@
 
 ² DPGame.json can be recreate with UnpackMyGame with a TBGame.xml or EBGame.xml but it's better to make it with Pack-My-Game
 
-## Language (05/04/2021):
- * WPF
- * .netCore 3.1
+
 
 ## Dependances (04/04/2021):
  * DxPath
