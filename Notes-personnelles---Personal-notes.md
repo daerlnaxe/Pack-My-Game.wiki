@@ -1,3 +1,5 @@
+TODO: Dégrossir toute cette partie pour la passer sur les pages du wiki et ne conserver que le travail en cours
+
 # Pack My Game:
 ### Features
 
