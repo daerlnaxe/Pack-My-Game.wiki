@@ -6,7 +6,7 @@ Welcome to the Pack-My-Game wiki!
 - UnPack-My-Game: Alpha 1.0.1.0
 
 ### Wiki:
-- [Summary](https://github.com/daerlnaxe/Pack-My-Game/wiki/Pack-My-Game-(En)) (English)
+- [Summary](https://github.com/daerlnaxe/Pack-My-Game/wiki/Summary) (English)
 - Version Française
 
 ### Screenshots
