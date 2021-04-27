@@ -29,7 +29,6 @@
     <li><a href="https://github.com/daerlnaxe/Pack-My-Game/wiki/UnPack-My-Game-(Fr)">Unpack My Game</a></li>
   </ul>
 
-
   <h3>Aide</h3>
   <ul>
     <li><a href="https://github.com/daerlnaxe/Pack-My-Game/wiki/Pack-My-Game-*-Help-(FR)">Pack My Game</a></li>
@@ -37,6 +36,11 @@
   <h3>Developpement</h3>
   <ul>
     <li><a href=""></a></li>
+  </ul>
+  <h3>Development</h3>
+  <ul>
+    <li><a href="https://github.com/daerlnaxe/Pack-My-Game/wiki/Pack-My-Game-*-Development-(Fr)">Pack My Game</a></li>
+    <li><a href="https://github.com/daerlnaxe/Pack-My-Game/wiki/Unpack-My-Game-*-Development-(Fr)">Unpack My Game</a></li>
   </ul>
 </details>
 
