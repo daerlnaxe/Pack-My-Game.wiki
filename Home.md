@@ -13,6 +13,13 @@ Welcome to the Pack-My-Game wiki!
  * WPF
  * .netCore 3.1
 
+## Dependances (04/04/2021):
+ * DxPath
+ * DxTBoxCore
+ * HashCalc
+ * Hermes
+ * SevenZip (external)
+
 ### Screenshots
 ### [Configuration](https://github.com/daerlnaxe/Pack-My-Game/wiki/Configuration)
 
