@@ -1,8 +1,7 @@
 # [Home/Accueil](https://github.com/daerlnaxe/Pack-My-Game/wiki)
-
-<h2><a href="https://github.com/daerlnaxe/Pack-My-Game/wiki/Summary">Summary</a></h2>
 <details open>
   <summary>English menu</summary>
+  <h2><a href="https://github.com/daerlnaxe/Pack-My-Game/wiki/Summary">Summary</a></h2>
   <h3>Informations</h3>
   <ul>
     <li><a href="https://github.com/daerlnaxe/Pack-My-Game/wiki/Pack-My-Game-(En)">Pack My Game</a></li>
