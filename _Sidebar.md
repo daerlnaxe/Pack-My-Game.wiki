@@ -23,14 +23,11 @@
 <details>
   <summary>Menu (French)</summary>
 
-  <h3>Help</h3>
+  <h3>Aide</h3>
   <ul>
     <li><a href="https://github.com/daerlnaxe/Pack-My-Game/wiki/Pack-My-Game-*-Help-(FR)">Pack My Game</a></li>
   </ul>
 </details>
 
- Sommaire 
-### Help
- - []()
 
 [Notes personnelles / Personal Notes](https://github.com/daerlnaxe/Pack-My-Game/wiki/Notes-personnelles---Personal-notes)
