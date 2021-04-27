@@ -33,10 +33,7 @@
   <ul>
     <li><a href="https://github.com/daerlnaxe/Pack-My-Game/wiki/Pack-My-Game-*-Help-(FR)">Pack My Game</a></li>
   </ul>
-  <h3>Developpement</h3>
-  <ul>
-    <li><a href=""></a></li>
-  </ul>
+
   <h3>Development</h3>
   <ul>
     <li><a href="https://github.com/daerlnaxe/Pack-My-Game/wiki/Pack-My-Game-*-Development-(Fr)">Pack My Game</a></li>
