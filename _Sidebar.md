@@ -23,6 +23,13 @@
 <details>
   <summary>Menu (French)</summary>
 
+  <h3>Informations</h3>
+  <ul>
+    <li><a href="https://github.com/daerlnaxe/Pack-My-Game/wiki/Pack-My-Game-(Fr)">Pack My Game</a></li>
+    <li><a href="https://github.com/daerlnaxe/Pack-My-Game/wiki/UnPack-My-Game-(Fr)">Unpack My Game</a></li>
+  </ul>
+
+
   <h3>Aide</h3>
   <ul>
     <li><a href="https://github.com/daerlnaxe/Pack-My-Game/wiki/Pack-My-Game-*-Help-(FR)">Pack My Game</a></li>
