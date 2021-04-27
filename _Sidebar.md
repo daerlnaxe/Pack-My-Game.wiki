@@ -41,6 +41,7 @@
     <li><a href="https://github.com/daerlnaxe/Pack-My-Game/wiki/Unpack-My-Game-*-Development-(Fr)">Unpack My Game</a></li>
   </ul>
 </details>
+***
 
 
 [Notes personnelles / Personal Notes](https://github.com/daerlnaxe/Pack-My-Game/wiki/Notes-personnelles---Personal-notes)
