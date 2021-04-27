@@ -1,5 +1,5 @@
 # [Home/Accueil](https://github.com/daerlnaxe/Pack-My-Game/wiki)
-<details>
+<details open>
   <summary>English menu</summary>
   <h2><a href="https://github.com/daerlnaxe/Pack-My-Game/wiki/Summary">Summary</a></h2>
   <h3>Informations</h3>
@@ -19,8 +19,9 @@
   </ul>
 </details>
 
+***
 
-<details>
+<details open>
   <summary>Menu (French)</summary>
 
   <h2><a href="https://github.com/daerlnaxe/Pack-My-Game/wiki/Sommaire">Sommaire</a></h2>
@@ -41,6 +42,7 @@
     <li><a href="https://github.com/daerlnaxe/Pack-My-Game/wiki/Unpack-My-Game-*-Development-(Fr)">Unpack My Game</a></li>
   </ul>
 </details>
+
 ***
 
 
