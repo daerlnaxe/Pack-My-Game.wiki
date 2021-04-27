@@ -16,6 +16,7 @@
   * A part pour les fichiers roms conserve la structure si nécessaire. 
 - Page principale: correction de l'extraction de plateforme
 - Page principale: Launchbox Path & Working path remis avec clic pour ouvrir les dossiers etc...
+- Ajout de l'extraction tbgame.xml
 
 ### Correctif
 - Extraction des liens par défaut (musique, vidéos...) possible sans packer.
