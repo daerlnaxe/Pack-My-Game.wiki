@@ -12,11 +12,5 @@
 
 
 
-## Dependances (04/04/2021):
- * DxPath
- * DxTBoxCore
- * HashCalc
- * Hermes
- * LaunchBoxXML
- * SevenZip (external)
+
 
