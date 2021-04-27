@@ -1,5 +1,8 @@
 # [Home/Accueil](https://github.com/daerlnaxe/Pack-My-Game/wiki)
-## [Summary](https://github.com/daerlnaxe/Pack-My-Game/wiki/Summary) (English)
+<details open>
+  <summary><a href="https://github.com/daerlnaxe/Pack-My-Game/wiki/Summary">Summary</a></summary>
+</details>
+## [Summary]() (English)
 ### Informations
  - [Pack My Game](https://github.com/daerlnaxe/Pack-My-Game/wiki/Pack-My-Game-(En))
  - [Unpack My Game](https://github.com/daerlnaxe/Pack-My-Game/wiki/UnPack-My-Game-(En))
@@ -10,8 +13,9 @@
  - [Unpack My Game](https://github.com/daerlnaxe/Pack-My-Game/wiki/Unpack-My-Game-*-Development-(En))
 
 
-<detail>
-  <summary><h2>Sommaire (French)</h2></summary>
+<details>
+  <summary>Sommaire (French)</summary>
+
   <h3>Help</h3>
 </details>
  Sommaire (French)
