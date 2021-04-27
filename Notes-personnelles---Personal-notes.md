@@ -14,6 +14,10 @@
   * Les répertoires spéciaux récupèrent ce qui est laissé en lien dans les balises + ce qui est trouvé en fouillant dans le répertoire plateforme (doublons levés)
 - Structure: 
   * A part pour les fichiers roms conserve la structure si nécessaire. 
+
+***
+
+Nouvelle version
 - Page principale: correction de l'extraction de plateforme
 - Page principale: Launchbox Path & Working path remis avec clic pour ouvrir les dossiers etc...
 - Ajout de l'extraction tbgame.xml
