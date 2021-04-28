@@ -1,5 +1,29 @@
 ### Versions
- * Unpack My Game (Alpha) 1.0.1.0:
+## Unpack My Game: Alpha 1.0.1.1 (28/04/2021)
+ - General: Debug enabled on mode 2.
+ - General: Log enabled.
+ - General: "Remove a folder" enabled on page dpgmaker for LaunchBox.
+ - DPGCore: backup of platform file.
+ - GamePaths : Uses Xelement rather than LBGame;
+ - Test to verify if the path for launchbox is valid.
+ - Bugfix on CheatCodes when examinating a folder.
+ - Bugfix on configuration window about save parameters.
+ - Added into the configuration window of a button to reinitialize subfolders by saved parameters (in addition of reset factory).
+ - Added a verification system on the working structure.
+     * Possibility to get the right folder on game part.
+     * Security to refuse exit of working folder.
+     * Show a window that give a state of structure.
+     * Via TBGame or EBgame, applications are managed differently in compareason of manuals, videos... If the path doesn't match, it replaced by the file found locally that have the same name. I would have liked it differently but it involves calculating the sums of the files, checking, it is too long knowing that anyway once injected the user can modify.
+ - Some bugfixes on library for the external window.
+ - Bugfix on DPGame reading.
+ - Bugfix on model to inject folders, remove methods added.
+ - Removed method that allow to select default rom, XML structure of Launchbox could bears problem, it's better to use LaunchBox.
+ - Removed limit of ".\" for paths on the root of LaunchBox
+ - Modification of target assign to taking that the platform is not given with modified paths, but with relative paths.
+ - Taking of the option to not inject custom fields.
+
+
+## Unpack My Game (Alpha) 1.0.1.0:
    - Rewriting program to use DPGame.json (it traces default files + default app and additionnal apps)
    - Depacking will depack ALL games before to begin copy and injection, if you use the program with several games you wan leave until it finished.
    - Algorithm is splitted to allow to the user to continue if something go wrong.
