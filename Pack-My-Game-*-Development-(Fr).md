@@ -11,6 +11,8 @@ précisés dans un fichier .cue.
     - Correctif sur l'extracteur de DPGame, normalement fonctionnel, conserve la structure et respecte le clone copy.
     - Modification de la préparation des jeux pour tenir compte du changement de platform qui renvoie les liens exacts du xml
     - Modification de la préparation des jeux, fenêtre visuelle indiquant à l'utilisateur l'état de tous les chemins et prise en compte de sa décision.
+    - Configuration: Les options de compression ont été ramenées au niveau de compression.
+    - Configuration: Ajout des options pour régler la structure.
 
 ### 21/04/2021 
  * Common PMG (Alpha)1.0.0.1:
