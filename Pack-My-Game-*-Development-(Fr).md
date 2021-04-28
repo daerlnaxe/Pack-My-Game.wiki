@@ -1,6 +1,6 @@
 ## Versions:
 ### 28/04/2021
- * Pack My Game 2.0.0.5
+ * Pack My Game: Alpha 2.0.0.5
     - Extraction des liens par défaut (musique, vidéos...) possible sans packer.
     - Vérification de l'état des liens d'un ou plusieurs jeux, sans packer.
     - L'ajout de fichiers jeux n'impacte pas DPGame.json, c'est juste pour rajouter des fichiers manquants à packer comme les fichiers additionnels 
