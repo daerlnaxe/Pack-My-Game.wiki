@@ -22,16 +22,9 @@ Nouvelle version
 - Page principale: correction de l'extraction de plateforme
 - Page principale: Launchbox Path & Working path remis avec clic pour ouvrir les dossiers etc...
 - Ajout de l'extraction tbgame.xml
+- retrait de l'option pour conserver la structure pour les vidéos.
 
-### Correctif
-- Extraction des liens par défaut (musique, vidéos...) possible sans packer.
-- Vérification de l'état des liens d'un ou plusieurs jeux, sans packer.
-- L'ajout de fichiers jeux n'impacte pas DPGame.json, c'est juste pour rajouter des fichiers manquants à packer comme les fichiers additionnels précisés dans un fichier .cue.
-- Abandon de la sélection de la rom par défaut, pourrait induire un utilisateur en erreur s'il l'utilise sur des données différentes des roms.
-- Configuration: ajout du paramétrage possible pour conserver la structure pour chaque catégorie.
-- Correctif sur l'extracteur de DPGame, normalement fonctionnel, conserve la structure et respecte le clone copy.
-- Modification de la préparation des jeux pour tenir compte du changement de platform qui renvoie les liens exacts du xml
-- Modification de la préparation des jeux, fenêtre visuelle indiquant à l'utilisateur l'état de tous les chemins et prise en compte de sa décision.
+
 
 
 ### TODO:
