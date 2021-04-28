@@ -6,7 +6,8 @@
     - L'ajout de fichiers jeux n'impacte pas DPGame.json, c'est juste pour rajouter des fichiers manquants à packer comme les fichiers additionnels 
 précisés dans un fichier .cue.
     - Abandon de la sélection de la rom par défaut, pourrait induire un utilisateur en erreur s'il l'utilise sur des données différentes des roms.
-    - Configuration: ajout du paramétrage possible pour conserver la structure pour chaque catégorie.
+    - ~~Configuration: ajout du paramétrage possible pour conserver la structure pour chaque catégorie.~~
+    - Configuration: ajout du paramétrage possible, pour conserver la structure pour les jeux/cheats/manuels/musiques
     - Correctif sur l'extracteur de DPGame, normalement fonctionnel, conserve la structure et respecte le clone copy.
     - Modification de la préparation des jeux pour tenir compte du changement de platform qui renvoie les liens exacts du xml
     - Modification de la préparation des jeux, fenêtre visuelle indiquant à l'utilisateur l'état de tous les chemins et prise en compte de sa décision.
