@@ -6,13 +6,14 @@
     - L'ajout de fichiers jeux n'impacte pas DPGame.json, c'est juste pour rajouter des fichiers manquants à packer comme les fichiers additionnels 
 précisés dans un fichier .cue.
     - Abandon de la sélection de la rom par défaut, pourrait induire un utilisateur en erreur s'il l'utilise sur des données différentes des roms.
-    - ~~Configuration: ajout du paramétrage possible pour conserver la structure pour chaque catégorie.~~
-    - Configuration: ajout du paramétrage possible, pour conserver la structure pour les jeux/cheats/manuels/musiques
-    - Correctif sur l'extracteur de DPGame, normalement fonctionnel, conserve la structure et respecte le clone copy.
     - Modification de la préparation des jeux pour tenir compte du changement de platform qui renvoie les liens exacts du xml
     - Modification de la préparation des jeux, fenêtre visuelle indiquant à l'utilisateur l'état de tous les chemins et prise en compte de sa décision.
     - Configuration: Les options de compression ont été ramenées au niveau de compression.
+    - ~~Configuration: ajout du paramétrage possible pour conserver la structure pour chaque catégorie.~~
+    - Configuration: ajout du paramétrage possible, pour conserver la structure pour les jeux/cheats/manuels/musiques
     - Configuration: Ajout des options pour régler la structure.
+    - Correctif sur l'extracteur de DPGame, normalement fonctionnel, conserve la structure et respecte le clone copy.
+    - Correctif sur un bug qui arrivait quand on passait sur la configuration et qu'on revenait sur la page avec un jeu sélectionné, puis qu'on lançait "process".
 
 ### 21/04/2021 
  * Common PMG (Alpha)1.0.0.1:
