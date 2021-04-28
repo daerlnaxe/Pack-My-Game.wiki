@@ -18,20 +18,10 @@ TODO: Dégrossir toute cette partie pour la passer sur les pages du wiki et ne c
 
 ***
 
-Nouvelle version
-- Page principale: correction de l'extraction de plateforme
-- Page principale: Launchbox Path & Working path remis avec clic pour ouvrir les dossiers etc...
-- Ajout de l'extraction tbgame.xml
-- retrait de l'option pour conserver la structure pour les vidéos.
-
-
-
-
 ### TODO:
  - [x] L'annulation de la tâche n'arrête pas la compression zip.
  - [ ] Vérifier que l'annulation de la tâche arrête les copies
  - [ ] Améliorer l'affichage de la progression totale.
- - [ ] Il faut séparer le contrôle des links, null ne casse pas, lien cassé si.
  - [ ] Passer les cases pour la compression sur la page où l'on choisit le level de compression
  - [x] Crash, choisi plateforme + game => configuration => retour à la page => process (crash). Cause: la plateforme n'est plus sélectionnée alors que les jeux si. 
  - [ ] Voir pour la sauvegarde de la configuration pour conserver la machine et les jeux (ou tout lever)
