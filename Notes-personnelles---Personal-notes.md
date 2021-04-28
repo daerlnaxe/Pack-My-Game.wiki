@@ -1,16 +1,15 @@
 TODO: Dégrossir toute cette partie pour la passer sur les pages du wiki et ne conserver que le travail en cours
 
 # Pack My Game:
-### Features
 
-##
+## Notes
 - Vérification dès le début de l'état des liens du jeu.
 - EBGame et TBGame sont verbatim, EBGame modifie juste les balises nécessaires.
 - GamePaths suit les fichiers par défaut
-- GamePathsExt conserve en plus la liste des fichiers trouvés, avec leur lien réel.
-- La copie vérifie toujours que le répertoire de travail est  bien dans le lien donné, renvoie une erreur managé hors du pack du jeu
-- Treeview ... (A compléter)
+- GameDataCont conserve en plus la liste des fichiers trouvés, avec leur lien réel.
+- Treeview représente la structure du dossier de travail
 - Platform: On utilise une classe pour les chemins.
+  * Les paths ne sont pas modifiés 
   * Normalement les roms, manuels, musics et vidéos ont une gestion à part et sont considérés comme répertoire spéciaux.
   * Les répertoires spéciaux conservent la structure, on verra pour la suite, LaunchBox utilisant thème vidéo pour le moment on va faire ainsi.
   * Les répertoires spéciaux récupèrent ce qui est laissé en lien dans les balises + ce qui est trouvé en fouillant dans le répertoire plateforme (doublons levés)
@@ -46,7 +45,7 @@ Nouvelle version
 
 
 # UnPack My Game:
-## Reprise à zéro des Core:
+## Notes:
  * Aucun rajout de roms possible, les noms des roms/jeux doivent être spécifiés dans EBGame, TBGame ou bien DPGame.json
  * Id = ID = unique.
  * Les Cores doivent vérifier que la plateforme du jeu et celle de destination sont les mêmes.
