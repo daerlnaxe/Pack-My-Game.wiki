@@ -1,5 +1,3 @@
-TODO: Dégrossir toute cette partie pour la passer sur les pages du wiki et ne conserver que le travail en cours
-
 # Pack My Game:
 
 ## Notes
@@ -43,32 +41,11 @@ TODO: Dégrossir toute cette partie pour la passer sur les pages du wiki et ne c
 ### Launchbox Core DPG:
  - Injection verbatim.
  - Testé avec une plateforme modifiée
- - [ ] Testé avec une plateforme de base (les données sont dans le dossier LaunchBox)
+ - Testé avec une plateforme de base (les données sont dans le dossier LaunchBox)
 
 
 ### Correctif
- - General: Debug activé sur le mode numéro 2.
- - General: Log mis en place.
- - General: "Enlever un dossier" sur la page dpgmaker de LaunchBox.
- - DPGCore: backup du fichier concernant la machine
- - GamePaths : Utilise un xelement plutôt que LBGame;
- - Test pour vérifier si le chemin de launchbox est valable.
- - Bug sur les CheatCodes lors de l'examen du dossier 
- - Correctif fenêtre de configuration au sujet de la sauvegarde des paramètres.
- - Ajout dans la fenêtre de configuration d'un bouton pour réinitialiser les sous-dossiers en fonction de la sauvegarde.
- - Mise en place d'un système de vérification de la structure avant le travail.
-     * Possibilité de récupérer le bon dossier sur la partie jeux
-     * Sauvegarde dans les dossiers par défaut
-     * Sécurité pour ne pas sortir du dossier de travail
-     * Affichage d'une fenêtre récapitulant l'état de la structure
-     * Via TBGame ou EBgame, les applications sont traitées différemment des manuels, videos... si le chemin indiqué ne correspond pas on remplace par le fichier trouvé localement qui a le même nom. J'aurais aimé différemment mais ça passe par calculer les sommes des fichiers, vérifier, c'est trop long sachant que de toute façon une fois injecté l'utilisateur peut modifier.
- - Quelques correctifs sur la bibliothèque de fenêtre externe.
- - Bug fix sur la lecture DPGame, écriture à faire.
- - Correctif du modèle d'injection de dossiers, mise en place des fonctions remove.
- - Retrait de la fonction permettant la selection de la rom par défaut, la structure XML de Launchbox pourrait amener des problèmes.
- - Retrait du ".\" pour les chemins à la racine de LaunchBox
- - Modification de l'assign target pour tenir compte du fait que la plateforme n'est plus renvoyée avec des dossiers modifiés, mais avec les dossiers relatifs.
- - Prise en compte de l'option pour ne pas injecter les custom fields.
+ 
 
 ### Todo
  - [ ] General: DPGame maker: changer l'open file dialog par une fenêtre wpf de choix multiple
@@ -80,17 +57,6 @@ TODO: Dégrossir toute cette partie pour la passer sur les pages du wiki et ne c
  - [ ] DPGMaker: Splitter pour faire un new/edit ?
  - [ ] Changement visuel entre les pages pour aider l'utilisateur
  - [ ] Réfléchir si on doit mettre une sécurité sur tous les dossiers à récupérer
-
-
-récupéré
-### Todo:
- - [x] Method to verify if game is already in xml File
- - [x] Ask if you want to remove the previous game before to inject
- - [ ] Rewrite oldest backup file.
- - [ ] Rewrite injection of games to remove serialization for the launchboxadapt part
- - [ ] Window for launchboxadapt add column showing what comes from ebgame, and what is relative to Launchbox Xml File
- - [ ] See to support AlternateName
-
 
 # Common PMG:
  * Partie commune, dissociée du reste.
@@ -104,37 +70,5 @@ récupéré
  - ~~Modification de la collecte des dossiers de plateforme pour tenir compte de la localisation par défaut des fichiers utilisée par LaunchBox~~
 
 ***
-Abandonné
 
- * LaunchboxAdapt: change les chemins dans les données des roms, et copie dans les répertoires définis dans les données de l'application LaunchBox installée.
- * LaunchBoxEB: Copie exactement comme c'est écrit dans les données du jeu sauvegardé, crée un fichier au nom de la plateforme si nécessaire. Pas de création d'une machine dans les données de LaunchBox qui normalement doit détecter et en créer une.
-
- * LauchBoxAdapt:  
-   - Platform: on utilise une classe pour les chemins, peut poser problème mais peu de chances de trop évoluer.
-   - Sachant qu'on va adapter le nom de la plateforme / les paths divers => EBGame sera utilisé.
-   - Retrait du jeu si présence (avec demande, commun)
-   - Injection des jeux réalisée par ~~sérialisation~~ (Methode par réflexion utilisant les attributs xml).
-      * Les types int? sont passés si c'est null sinon LaunchBox plante.
-   - Injection des applications additionnelles réalisée avec XElement.
-   - Injection des custom field réalisée avec xelement.
-   - On peut envoyer le jeu dans un dossier au nom du jeu (par exemple) lorsqu'on a la fenêtre indiquant les dossiers cibles.
-
- * LaunchBoxEB:
-   - Méthode de dernier secours, LaunchBox recrée la plateforme, il faudra lui changer ses répértoires (utiliser le plugin Sapp-Pas-Root)
-   - On passe par une class LBGame basée sur la lecture d'EBGame car il y a définition de tous les chemins dedans (en théorie).
-   - Retrait du jeu si présence avec demande (commun avec LaunchBoxAdapt)
-   - Injection des jeux utilisant la même méthode que pour LaunchBoxAdapt (reflexion + attributs xml) 
-   - Injection des applications additionnelles réalisée avec XElement.
-   - Injections des custom field réalisée avec xelement.
-  
-
-  - [ ] En profiter pour renommer et dissocier la méthode de sorte d'avoir un retrait de jeu/AdditionnalApp/CustomField
-  - [ ] l'injection de plateforme doit inclure une fonction de vérification des paths avant !
- 
- * LaunchBoxTB:
-  - On va passer sans class avec des injections complètes directement le TB + directement la plateforme.
-  - l'utilisateur doit il impérativement être sur de tous les paths ? 
-  - Serait il intéressant de créer un système de concordance ? 
-  - Une autre solution réside par dissocier l'ajout direct de la machine, en vérifiant qu'elle n'existe pas déjà, puis de laisser faire l'utilisateur qui aura donc le choix entre EB / TB / LaunchboxAdapt.
-  - Réfléchir à tout cela car l'utilisation de true backup serait avantageuse pour garantir une copie verbatim.
 
