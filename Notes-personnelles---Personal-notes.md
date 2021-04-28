@@ -14,7 +14,7 @@ TODO: Dégrossir toute cette partie pour la passer sur les pages du wiki et ne c
   * Les répertoires spéciaux conservent la structure, on verra pour la suite, LaunchBox utilisant thème vidéo pour le moment on va faire ainsi.
   * Les répertoires spéciaux récupèrent ce qui est laissé en lien dans les balises + ce qui est trouvé en fouillant dans le répertoire plateforme (doublons levés)
 - Structure: 
-  * A part pour les fichiers roms conserve la structure si nécessaire. 
+  * A part pour les vidéos (rapport avec ThemeVideo) on peut configurer si on conserve la structure. 
 
 ***
 
