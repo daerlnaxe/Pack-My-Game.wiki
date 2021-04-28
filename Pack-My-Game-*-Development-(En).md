@@ -1,4 +1,17 @@
 ## Versions:
+### 28/04/2021
+ * Pack My Game: Alpha 2.0.0.5
+    - Extracting default links (musics, videos...) possible without packing.
+    - Vérifiy state of links for one or several game(s), without packing.
+    - Adding games files doesn't affect DPGame.json, it's just to add missing files without packing (like with additionnal files of a .cue file).
+    - Aborting the possibility to modify the default rom selection.
+    - Modification of the games preparation to considerate the modification about scraping a platform.
+    - Modification of the games preparation, window showing to the user the state of all paths and possibility to modify some default files.
+    - Configuration: Options for compression moved to the tab where you can modify level compression.
+    - Configuration: Added options to keep structure for games/cheats/manuals/musics
+    - Bugfix on DPGame extractor.
+    - Bugfix on a bug that happen when selecting a game but going to configuration then back and launch process.
+
 ### 21/04/2021 
  * Common PMG (Alpha)1.0.0.1:
    - Common library between programs.
