@@ -19,6 +19,8 @@
 ### TODO:
  - [ ] Bug, quand on spécifie LaunchBox dans la partie configuration il n'y a pas de mise à jour de l'UI
  - [ ] Ajouter dans le menu contextuel sur un jeu la possibilité d'aller au dossier de travail par l'explorateur.
+ - [ ] Garder la sauvegarde quand on bouge de répertoire
+ - [ ] Idée pour l'icone: game + save 
  - [ ] Penser à ne plus zipper à la root pour les distributions.
  - [x] L'annulation de la tâche n'arrête pas la compression zip.
  - [ ] Vérifier que l'annulation de la tâche arrête les copies
