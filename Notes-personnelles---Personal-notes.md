@@ -17,6 +17,7 @@
 ***
 
 ### TODO:
+ - [ ] Prévoir un bouton reload du fichier des plateformes, utile quand on modifie sous LaunchBox le nom d'une plateforme, en même temps.
  - [ ] Bug, quand on spécifie LaunchBox dans la partie configuration il n'y a pas de mise à jour de l'UI
  - [ ] Ajouter dans le menu contextuel sur un jeu la possibilité d'aller au dossier de travail par l'explorateur.
  - [ ] Garder la sauvegarde quand on bouge de répertoire, config local semble le mieux adapté. Voir selon pour conserver le lien vers LaunchBox en relative plutôt.
