@@ -18,6 +18,7 @@
 
 ### TODO:
  - [ ] Bug, quand on spécifie LaunchBox dans la partie configuration il n'y a pas de mise à jour de l'UI
+ - [ ] Penser à ne plus zipper à la root pour les distributions.
  - [x] L'annulation de la tâche n'arrête pas la compression zip.
  - [ ] Vérifier que l'annulation de la tâche arrête les copies
  - [ ] Améliorer l'affichage de la progression totale.
