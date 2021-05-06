@@ -17,6 +17,7 @@
 ***
 
 ### TODO:
+ - [ ] Générer un NPGame par le menu contextuel
  - [ ] Arranger les plateformes par nom
  - [ ] Mettre une boite quand on a terminé d'extraire les DPGAmes par le menu contextuel.
  - [ ] Prévoir un bouton reload du fichier des plateformes, utile quand on modifie sous LaunchBox le nom d'une plateforme, en même temps.
