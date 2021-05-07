@@ -14,10 +14,11 @@
 - Structure: 
   * A part pour les vidéos (rapport avec ThemeVideo) on peut configurer si on conserve la structure. 
 
-***
+### Work In Progress:
+ - Ajout d'une fonction pour extraire un NPBackup.
 
 ### TODO:
- - [ ] Générer un NPGame par le menu contextuel
+ - [x] Générer un NPGame par le menu contextuel
  - [ ] Arranger les plateformes par nom
  - [ ] Prévoir un bouton reload du fichier des plateformes, utile quand on modifie sous LaunchBox le nom d'une plateforme, en même temps.
  - [ ] Bug, quand on spécifie LaunchBox dans la partie configuration il n'y a pas de mise à jour de l'UI
@@ -31,6 +32,7 @@
  - [x] Crash, choisi plateforme + game => configuration => retour à la page => process (crash). Cause: la plateforme n'est plus sélectionnée alors que les jeux si. 
  - [ ] Voir pour la sauvegarde de la configuration pour conserver la machine et les jeux (ou tout lever)
 
+***
 
 # UnPack My Game:
 ## Notes:
