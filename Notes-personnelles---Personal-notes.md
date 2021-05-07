@@ -16,6 +16,7 @@
 
 ### Work In Progress:
  - Ajout d'une fonction pour extraire un NPBackup.
+ - BugFix: launchbox null;
 
 ### TODO:
  - [x] Générer un NPGame par le menu contextuel
