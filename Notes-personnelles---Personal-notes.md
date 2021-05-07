@@ -25,9 +25,9 @@
  - [ ] Idée pour l'icone: game + save 
  - [ ] Penser à ne plus zipper à la root pour les distributions.
  - [x] L'annulation de la tâche n'arrête pas la compression zip.
- - [ ] Vérifier que l'annulation de la tâche arrête les copies
+ - [x] Vérifier que l'annulation de la tâche arrête les copies
  - [ ] Améliorer l'affichage de la progression totale.
- - [ ] Passer les cases pour la compression sur la page où l'on choisit le level de compression
+ - [x] Passer les cases pour la compression sur la page où l'on choisit le level de compression
  - [x] Crash, choisi plateforme + game => configuration => retour à la page => process (crash). Cause: la plateforme n'est plus sélectionnée alors que les jeux si. 
  - [ ] Voir pour la sauvegarde de la configuration pour conserver la machine et les jeux (ou tout lever)
 
