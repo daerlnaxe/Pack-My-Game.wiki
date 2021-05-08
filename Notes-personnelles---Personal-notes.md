@@ -21,12 +21,13 @@
  - Bugfix: Language selection
  - The platforms are ordered by Name.
  - Bugfix: The platforms are refreshed after submit a new configuration (conserve en mémoire la plateforme sélectionnée)
+ - Reload platforms (keep platform selected)
 
 
 ### TODO:
  - [x] Générer un NPGame par le menu contextuel
  - [x] Arranger les plateformes par nom
- - [ ] Prévoir un bouton reload du fichier des plateformes, utile quand on modifie sous LaunchBox le nom d'une plateforme, en même temps.
+ - [x] Prévoir un bouton reload du fichier des plateformes, utile quand on modifie sous LaunchBox le nom d'une plateforme, en même temps.
  - [x] Bug, quand on spécifie LaunchBox dans la partie configuration il n'y a pas de mise à jour de l'UI
  - [x] Garder la sauvegarde quand on bouge de répertoire, config local semble le mieux adapté. Voir selon pour conserver le lien vers LaunchBox en relative plutôt.
  - [ ] Idée pour l'icone: game + save 
