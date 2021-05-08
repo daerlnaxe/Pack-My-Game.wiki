@@ -17,13 +17,14 @@
 ### Work In Progress:
  - Ajout d'une fonction pour extraire un NPBackup.
  - BugFix: launchbox null;
+ - Config: Abandon de l'ancien système pour un système local en json.
 
 ### TODO:
  - [x] Générer un NPGame par le menu contextuel
  - [ ] Arranger les plateformes par nom
  - [ ] Prévoir un bouton reload du fichier des plateformes, utile quand on modifie sous LaunchBox le nom d'une plateforme, en même temps.
  - [ ] Bug, quand on spécifie LaunchBox dans la partie configuration il n'y a pas de mise à jour de l'UI
- - [ ] Garder la sauvegarde quand on bouge de répertoire, config local semble le mieux adapté. Voir selon pour conserver le lien vers LaunchBox en relative plutôt.
+ - [x] Garder la sauvegarde quand on bouge de répertoire, config local semble le mieux adapté. Voir selon pour conserver le lien vers LaunchBox en relative plutôt.
  - [ ] Idée pour l'icone: game + save 
  - [ ] Penser à ne plus zipper à la root pour les distributions.
  - [x] L'annulation de la tâche n'arrête pas la compression zip.
