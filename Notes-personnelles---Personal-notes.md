@@ -25,12 +25,12 @@
  - Icone
 
 ### TODO:
+ - [ ] Passer la configuration en liens relatifs
  - [x] Générer un NPGame par le menu contextuel
  - [x] Arranger les plateformes par nom
  - [x] Prévoir un bouton reload du fichier des plateformes, utile quand on modifie sous LaunchBox le nom d'une plateforme, en même temps.
  - [x] Bug, quand on spécifie LaunchBox dans la partie configuration il n'y a pas de mise à jour de l'UI
  - [x] Garder la sauvegarde quand on bouge de répertoire, config local semble le mieux adapté. Voir selon pour conserver le lien vers LaunchBox en relative plutôt.
- - [ ] Penser à ne plus zipper à la root pour les distributions.
  - [x] L'annulation de la tâche n'arrête pas la compression zip.
  - [x] Vérifier que l'annulation de la tâche arrête les copies
  - [ ] Améliorer l'affichage de la progression totale.
