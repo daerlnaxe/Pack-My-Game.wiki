@@ -68,6 +68,7 @@
  - [ ] Editer le fichier xml pour changer la plateforme ? 
  - [ ] Check des droits des dossiers
  - [ ] Signaler quand l'écriture échoue
+ - [ ] Changer le dossier temporaire
  - [ ] General: DPGame maker: changer l'open file dialog par une fenêtre wpf de choix multiple
  - [ ] General: Nouvelle fenêtre de choix de fichier pour permettre une sélection multiple
     * Un menu à gauche
