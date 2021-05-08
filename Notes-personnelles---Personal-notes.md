@@ -18,6 +18,8 @@
  - Ajout d'une fonction pour extraire un NPBackup.
  - BugFix: launchbox null;
  - Config: Abandon de l'ancien système pour un système local en json.
+ - Bugfix: Language selection
+
 
 ### TODO:
  - [x] Générer un NPGame par le menu contextuel
