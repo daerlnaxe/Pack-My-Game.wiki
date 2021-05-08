@@ -21,7 +21,7 @@
  - Bugfix: Language selection
  - The platforms are ordered by Name.
  - Bugfix: The platforms are refreshed after submit a new configuration (conserve en mémoire la plateforme sélectionnée)
- - Reload platforms (keep platform selected)
+ - Reload platforms (keep platform selected and games)
 
 
 ### TODO:
