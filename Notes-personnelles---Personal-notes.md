@@ -65,7 +65,9 @@
 ### Todo
  - [ ] Passer en liens relatifs
  - [ ] Changer le système de configuration
- 
+ - [ ] Editer le fichier xml pour changer la plateforme ? 
+ - [ ] Check des droits des dossiers
+ - [ ] Signaler quand l'écriture échoue
  - [ ] General: DPGame maker: changer l'open file dialog par une fenêtre wpf de choix multiple
  - [ ] General: Nouvelle fenêtre de choix de fichier pour permettre une sélection multiple
     * Un menu à gauche
