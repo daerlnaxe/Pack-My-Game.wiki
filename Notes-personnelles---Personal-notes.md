@@ -69,6 +69,8 @@
  - Le mode d'injection est possible en folder ou archive
 
 ### Todo
+ - [ ] Afficher sur la page de garde le dossier temporaire
+ - [ ] Afficher sur la page de garde le dossier vers LaunchBox.
  - [ ] Passer en liens relatifs
  - [ ] Changer le système de configuration
  - [ ] Editer le fichier xml pour changer la plateforme ? 
