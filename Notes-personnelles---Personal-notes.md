@@ -73,6 +73,7 @@
  - [ ] Afficher sur la page de garde le dossier vers LaunchBox.
  - [ ] Passer en liens relatifs
  - [ ] Changer le système de configuration
+ - [ ] Bug quand on appuie sur escape pour sortir de l'injection de plateforme
  - [ ] Editer le fichier xml pour changer la plateforme ? 
  - [ ] Check des droits des dossiers
  - [ ] Signaler quand l'écriture échoue
