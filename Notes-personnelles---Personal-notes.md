@@ -60,9 +60,13 @@
  - Testé avec le dossier cheat code mauvais - Fonctionne
 
 ### Correctif
-- Mise en place de sécurités pour la copie, vérifie qu'un dossier existe avant de récupérer les fichiers (au cas où l'utilisateur décide de poursuivre en dépit des mises en garde) 
-- Copie, sur le core si la copie n'est pas possible arrête l'injection du jeu.
-- Regroupement des modes folder et files pour le core
+ - Mise en place de sécurités pour la copie, vérifie qu'un dossier existe avant de récupérer les fichiers (au cas où l'utilisateur décide de poursuivre en dépit des mises en garde) 
+ - Copie, sur le core si la copie n'est pas possible arrête l'injection du jeu.
+ - Regroupement des modes folder et files pour le core
+ - Mise en place de l'extraction 7zip (à tester)
+ - Mise en place de l'injection directe (sans copie de jeux)
+ - Détachement de la fonction d'injection pour permettre d'injecter uniquement, la fonction inject ancienne est renommée en export pour mieux correspondre.
+ - Le mode d'injection est possible en folder ou archive
 
 ### Todo
  - [ ] Passer en liens relatifs
@@ -72,7 +76,7 @@
  - [ ] Signaler quand l'écriture échoue
     * ok pour depackage
  - [ ] Changer le dossier temporaire
- - [ ] Permettre de n'injecter que les données sans copie des fichiers.
+ - [x] Permettre de n'injecter que les données sans copie des fichiers.
  - [ ] General: DPGame maker: changer l'open file dialog par une fenêtre wpf de choix multiple
  - [ ] General: Nouvelle fenêtre de choix de fichier pour permettre une sélection multiple
     * Un menu à gauche
