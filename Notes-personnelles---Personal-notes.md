@@ -102,6 +102,7 @@
  - XML_Games: Correction sur l'injection de Custom fields.
  - ~~Modification de la collecte des dossiers de plateforme pour tenir compte de la localisation par défaut des fichiers utilisée par LaunchBox~~
  - Icone
+ - Rajout de l'interface IConfiguration, socle commun pour les fichiers de configuration
 ***
 
 
