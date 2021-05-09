@@ -70,6 +70,7 @@
  - [ ] Editer le fichier xml pour changer la plateforme ? 
  - [ ] Check des droits des dossiers
  - [ ] Signaler quand l'écriture échoue
+    * ok pour depackage
  - [ ] Changer le dossier temporaire
  - [ ] Permettre de n'injecter que les données sans copie des fichiers.
  - [ ] General: DPGame maker: changer l'open file dialog par une fenêtre wpf de choix multiple
