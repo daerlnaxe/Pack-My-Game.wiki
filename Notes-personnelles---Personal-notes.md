@@ -62,7 +62,7 @@
 ### Correctif
 - Mise en place de sécurités pour la copie, vérifie qu'un dossier existe avant de récupérer les fichiers (au cas où l'utilisateur décide de poursuivre en dépit des mises en garde) 
 - Copie, sur le core si la copie n'est pas possible arrête l'injection du jeu.
-- Regroupement des modes folder et files
+- Regroupement des modes folder et files pour le core
 
 ### Todo
  - [ ] Passer en liens relatifs
