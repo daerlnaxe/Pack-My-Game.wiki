@@ -68,12 +68,13 @@
  - Détachement de la fonction d'injection pour permettre d'injecter uniquement, la fonction inject ancienne est renommée en export pour mieux correspondre.
  - Le mode d'injection est possible en folder ou archive
  - Bugfix: Sécurité pour empêcher un bug quand on ne choisit pas de fichier platform à injecter.
+ - Système de configuration changé pour un système local json.
 
 ### Todo
- - [ ] Afficher sur la page de garde le dossier temporaire
- - [ ] Afficher sur la page de garde le dossier vers LaunchBox.
+ - [x] Afficher sur la page de garde le dossier temporaire
+ - [x] Afficher sur la page de garde le dossier vers LaunchBox.
  - [ ] Passer en liens relatifs
- - [ ] Changer le système de configuration
+ - [x] Changer le système de configuration
  - [x] Bug quand on appuie sur escape pour sortir de l'injection de plateforme
  - [ ] Editer le fichier xml pour changer la plateforme ? 
  - [ ] Check des droits des dossiers
