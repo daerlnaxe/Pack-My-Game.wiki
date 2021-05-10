@@ -25,6 +25,7 @@
  - Icone
  - Liens relatifs
  - RAZ liste de jeux, jeux sélectionnés, plateforme quand on change sauvegarde en configuration
+ - Bugfix: Cheat code path null for launchbox core.
 
 ### TODO:
  - [x] Passer la configuration en liens relatifs
