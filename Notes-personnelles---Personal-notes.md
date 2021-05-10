@@ -24,6 +24,7 @@
  - Reload platforms (keep platform selected and games)
  - Icone
  - Liens relatifs
+ - RAZ liste de jeux, jeux sélectionnés, plateforme quand on change sauvegarde en configuration
 
 ### TODO:
  - [x] Passer la configuration en liens relatifs
