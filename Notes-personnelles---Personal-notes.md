@@ -23,9 +23,10 @@
  - Bugfix: The platforms are refreshed after submit a new configuration (conserve en mémoire la plateforme sélectionnée)
  - Reload platforms (keep platform selected and games)
  - Icone
+ - Liens relatifs
 
 ### TODO:
- - [ ] Passer la configuration en liens relatifs
+ - [x] Passer la configuration en liens relatifs
  - [x] Générer un NPGame par le menu contextuel
  - [x] Arranger les plateformes par nom
  - [x] Prévoir un bouton reload du fichier des plateformes, utile quand on modifie sous LaunchBox le nom d'une plateforme, en même temps.
@@ -70,11 +71,13 @@
  - Bugfix: Sécurité pour empêcher un bug quand on ne choisit pas de fichier platform à injecter.
  - Système de configuration changé pour un système local json.
  - Modification du répertoire du travail
+ - Liens relatifs
+
 
 ### Todo
  - [x] Afficher sur la page de garde le dossier temporaire
  - [x] Afficher sur la page de garde le dossier vers LaunchBox.
- - [ ] Passer en liens relatifs
+ - [x] Passer en liens relatifs
  - [x] Changer le système de configuration
  - [x] Bug quand on appuie sur escape pour sortir de l'injection de plateforme
  - [ ] Editer le fichier xml pour changer la plateforme ? 
