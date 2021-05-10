@@ -69,6 +69,7 @@
  - Le mode d'injection est possible en folder ou archive
  - Bugfix: Sécurité pour empêcher un bug quand on ne choisit pas de fichier platform à injecter.
  - Système de configuration changé pour un système local json.
+ - Modification du répertoire du travail
 
 ### Todo
  - [x] Afficher sur la page de garde le dossier temporaire
