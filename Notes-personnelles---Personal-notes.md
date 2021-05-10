@@ -72,6 +72,7 @@
  - Système de configuration changé pour un système local json.
  - Modification du répertoire du travail
  - Liens relatifs
+ - Titre plus numéro de version
 
 
 ### Todo
