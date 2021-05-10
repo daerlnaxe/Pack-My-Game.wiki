@@ -26,6 +26,7 @@
  - Liens relatifs
  - RAZ liste de jeux, jeux sélectionnés, plateforme quand on change sauvegarde en configuration
  - Bugfix: Cheat code path null for launchbox core.
+ - Bugfix : Max Level of zip compression was wrong, set to 9 instead of 10.
 
 ### TODO:
  - [x] Passer la configuration en liens relatifs
