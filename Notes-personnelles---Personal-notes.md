@@ -15,33 +15,11 @@
   * A part pour les vidéos (rapport avec ThemeVideo) on peut configurer si on conserve la structure. 
 
 ### Work In Progress:
- - Ajout d'une fonction pour extraire un NPBackup.
- - BugFix: launchbox null;
- - Config: Abandon de l'ancien système pour un système local en json.
- - Bugfix: Language selection
- - The platforms are ordered by Name.
- - Bugfix: The platforms are refreshed after submit a new configuration (conserve en mémoire la plateforme sélectionnée)
- - Reload platforms (keep platform selected and games)
- - Icone
- - Liens relatifs
- - RAZ liste de jeux, jeux sélectionnés, plateforme quand on change sauvegarde en configuration
- - Bugfix: Cheat code path null for launchbox core.
- - Bugfix : Max Level of zip compression was wrong, set to 9 instead of 10.
- - Bugfix : Max level for 7zip compression was wrong
- - Bugfix : level compression scale works for both now.
+
 
 ### TODO:
- - [x] Passer la configuration en liens relatifs
- - [x] Générer un NPGame par le menu contextuel
- - [x] Arranger les plateformes par nom
- - [x] Prévoir un bouton reload du fichier des plateformes, utile quand on modifie sous LaunchBox le nom d'une plateforme, en même temps.
- - [x] Bug, quand on spécifie LaunchBox dans la partie configuration il n'y a pas de mise à jour de l'UI
- - [x] Garder la sauvegarde quand on bouge de répertoire, config local semble le mieux adapté. Voir selon pour conserver le lien vers LaunchBox en relative plutôt.
- - [x] L'annulation de la tâche n'arrête pas la compression zip.
- - [x] Vérifier que l'annulation de la tâche arrête les copies
+
  - [ ] Améliorer l'affichage de la progression totale.
- - [x] Passer les cases pour la compression sur la page où l'on choisit le level de compression
- - [x] Crash, choisi plateforme + game => configuration => retour à la page => process (crash). Cause: la plateforme n'est plus sélectionnée alors que les jeux si. 
  - [ ] Voir pour la sauvegarde de la configuration pour conserver la machine et les jeux (ou tout lever)
 
 ***
