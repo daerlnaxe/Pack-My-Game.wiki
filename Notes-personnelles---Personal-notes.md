@@ -78,7 +78,7 @@
  - Modification du répertoire du travail
  - Liens relatifs
  - Titre plus numéro de version
-
+ - Platform follow the platform entered in DPGame.json
 
 ### Todo
  - [x] Afficher sur la page de garde le dossier temporaire
