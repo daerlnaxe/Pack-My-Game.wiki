@@ -1,11 +1,11 @@
 
 ### Versions
 ## UnpackMyGame: Beta 1.0.2.1 (11/05/2021)
-- New system for relatives links (Write json in relative, read in hardlink)
-- Bugfix: bad relative link if link was not at the root of the drive.
-- Bugfix: extraction crashed before, because it used relative links.
-- Bugfix: Backup folder creation
-- Bugfix: LastPath doesn't exist (put security on other tmp path too)
+- Nouveau système pour les liens relatifs (Ecrit en json en relatif, lit en absolu)
+- Bugfix: mauvais lien relatif si le lien n'était pas à la racine du disque dur.
+- Bugfix: extraction crashait car elle utilisait des liens relatifs
+- Bugfix: création du dossier Backup
+- Bugfix: LastPath n'existe pas (mis aussi une sécurité sur les autres chemins)
 
 
 ## UnpackMyGame: Beta 1.0.2.0 (11/05/2021)
