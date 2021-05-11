@@ -1,31 +1,31 @@
 ## Versions:
 ### 11/05/2021 PackMyGame: Beta 2.0.1.0
-    - Added a method to extract a NBGame (xml datas with paths modified to just have the filenames).
-    - BugFix: LaunchBox null.
-    - Config: Old settings system stopped, for a new local system base on json.
-    - Bugfix: Language selection.
-    - The platforms are ordered by Name.
-    - Bugfix: The platforms are refreshed after submit a new configuration (conserve en mémoire la plateforme sélectionnée)
-    - Reload platforms (keep platform selected and games)
-    - Icon
-    - Paths for LaunchBox and Working Folder are stocked in relative.
-    - Reset for games and platform when LaunchBox path is modified.
-    - Bugfix: Cheat code path null for launchbox core.
-    - Bugfix : Max Level of zip compression was wrong, set to 9 instead of 10.
-    - Bugfix : Max level for 7zip compression was wrong
-    - Bugfix : level compression scale works for both now.
+ - Added a method to extract a NBGame (xml datas with paths modified to just have the filenames).
+ - BugFix: LaunchBox null.
+ - Config: Old settings system stopped, for a new local system base on json.
+ - Bugfix: Language selection.
+ - The platforms are ordered by Name.
+ - Bugfix: The platforms are refreshed after submit a new configuration (conserve en mémoire la plateforme sélectionnée)
+ - Reload platforms (keep platform selected and games)
+ - Icon
+ - Paths for LaunchBox and Working Folder are stocked in relative.
+ - Reset for games and platform when LaunchBox path is modified.
+ - Bugfix: Cheat code path null for launchbox core.
+ - Bugfix : Max Level of zip compression was wrong, set to 9 instead of 10.
+ - Bugfix : Max level for 7zip compression was wrong
+ - Bugfix : level compression scale works for both now.
 
 ### 28/04/2021 PackMyGame: Alpha 2.0.0.5
-    - Extracting default links (musics, videos...) possible without packing.
-    - Vérifiy state of links for one or several game(s), without packing.
-    - Adding games files doesn't affect DPGame.json, it's just to add missing files without packing (like with additionnal files of a .cue file).
-    - Aborting the possibility to modify the default rom selection.
-    - Modification of the games preparation to considerate the modification about scraping a platform.
-    - Modification of the games preparation, window showing to the user the state of all paths and possibility to modify some default files.
-    - Configuration: Options for compression moved to the tab where you can modify level compression.
-    - Configuration: Added options to keep structure for games/cheats/manuals/musics
-    - Bugfix on DPGame extractor.
-    - Bugfix on a bug that happen when selecting a game but going to configuration then back and launch process.
+ - Extracting default links (musics, videos...) possible without packing.
+ - Vérifiy state of links for one or several game(s), without packing.
+ - Adding games files doesn't affect DPGame.json, it's just to add missing files without packing (like with additionnal files of a .cue file).
+ - Aborting the possibility to modify the default rom selection.
+ - Modification of the games preparation to considerate the modification about scraping a platform.
+ - Modification of the games preparation, window showing to the user the state of all paths and possibility to modify some default files.
+ - Configuration: Options for compression moved to the tab where you can modify level compression.
+ - Configuration: Added options to keep structure for games/cheats/manuals/musics
+ - Bugfix on DPGame extractor.
+ - Bugfix on a bug that happen when selecting a game but going to configuration then back and launch process.
 
 ### 21/04/2021 
  * Common PMG (Alpha)1.0.0.1:
