@@ -45,7 +45,8 @@
 
 ### Correctif
  - Bugfix: last Archive path doesn't exist
- - Bugfix: Extraction used a relative path instead of an hardlink
+- Bug fix: the extraction used a relative path instead of a hard link when you just changed the path in the configuration window.
+
 
 ### Todo
  - [x] Vérifier le lien vers les archives avant d'ouvrir la fenêtre pour choisir des archives
