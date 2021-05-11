@@ -1,4 +1,20 @@
 ### Versions
+## UnpackMyGame Beta 1.0.2.0 (11/05/2021)
+ - Put securities for copie, check a folder exists before to get files
+ - Copy, on core if copy is not possible, stop injection of the game.
+ - Grouped folders and file mode, about full infection (copy & injection)
+ - Setting up 7zip extraction.
+ - Setting up direct injection (without copy game, manuals, videos...)
+ - Detachment of the injection method.
+ - Injection mode is possible in folder or archive.
+ - Bugfix: Security to remove a bug when no platform file is selected to inject.
+ - Configuration System changed for a local json file.
+ - Modification of working folder.
+ - Relative links.
+ - Title + version number.
+ - Platform follows the platform entered in DPGame.json
+ - Bugfix: prepare gdc, default value with string.empty was taken as real file.
+
 ## Unpack My Game: Alpha 1.0.1.1 (28/04/2021)
  - General: Debug enabled on mode 2.
  - General: Log enabled.
