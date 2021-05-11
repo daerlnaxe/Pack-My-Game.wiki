@@ -13,8 +13,8 @@
  - Modification du répertoire du travail
  - Liens relatifs
  - Titre plus numéro de version
- - Platform follow the platform entered in DPGame.json
- - Bugfix: prepare gdc, default value with string.empty was taken as real file.
+ - La plateforme suit la plateforme entrée dans DPGame.json
+ - Bugfix: prepare gdc, la valeur de défaut vide était considérée comme un fichier.
 
 ## Unpack My Game: Alpha 1.0.1.1 (28/04/2021)
  - General: Debug activé sur le mode numéro 2.
