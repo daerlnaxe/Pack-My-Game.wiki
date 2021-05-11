@@ -45,6 +45,7 @@
 
 ### Correctif
  - Bugfix: last Archive path doesn't exist
+ - Bugfix: Extraction used a relative path instead of an hardlink
 
 ### Todo
  - [x] Vérifier le lien vers les archives avant d'ouvrir la fenêtre pour choisir des archives
