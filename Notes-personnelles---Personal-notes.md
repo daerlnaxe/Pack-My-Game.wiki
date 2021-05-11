@@ -79,6 +79,7 @@
  - Liens relatifs
  - Titre plus numéro de version
  - Platform follow the platform entered in DPGame.json
+ - Bugfix: prepare gdc, default value with string.empty was taken as real file.
 
 ### Todo
  - [x] Afficher sur la page de garde le dossier temporaire
