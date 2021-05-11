@@ -1,10 +1,25 @@
 ## Versions:
-### 28/04/2021
- * Pack My Game: Alpha 2.0.0.5
+### 11/05/2021 PackMyGame: Beta 2.0.1.0
+    - Ajout une méthod pour extraire un NBGame (données xml modifiées avec seulement les noms de fichier).
+    - BugFix: LaunchBox null.
+    - Config: L'ancien système de paramètres est arrêté, au profit d'un nouveau système local basé sur json.
+    - Bugfix: Sélection de la langue.
+    - Les platformes sont ordonnées par nom.
+    - Bugfix: Les platformes sont rafraichies après avoir soumis une nouvelle configuration (conserve en mémoire la plateforme sélectionnée)
+    - Reload platformes (garde la plateforme sélectionnée en mémoire)
+    - Icone
+    - Paths pour LaunchBox et Working Folder sont stockés en relatif.
+    - Reset pour les jeux games et la plateforme quand le chemin LaunchBox est modifié.
+    - Bugfix: Chemin des cheat codes null, dans le core launchbox.
+    - Bugfix : Max Level pour la compression zip était mauvais, mis à 9 au lieu de 10.
+    - Bugfix : Max level pour la compression 7zip compression était mauvais, mis à 5 au lieu de 6.
+    - Bugfix : Le niveau de compression est opérationnel pour les deux.
+
+
+### 28/04/2021 PackMyGame: Alpha 2.0.0.5
     - Extraction des liens par défaut (musique, vidéos...) possible sans packer.
     - Vérification de l'état des liens d'un ou plusieurs jeux, sans packer.
-    - L'ajout de fichiers jeux n'impacte pas DPGame.json, c'est juste pour rajouter des fichiers manquants à packer comme les fichiers additionnels 
-précisés dans un fichier .cue.
+    - L'ajout de fichiers jeux n'impacte pas DPGame.json, c'est juste pour rajouter des fichiers manquants à packer comme les fichiers additionnels précisés dans un fichier .cue.
     - Abandon de la sélection de la rom par défaut, pourrait induire un utilisateur en erreur s'il l'utilise sur des données différentes des roms.
     - Modification de la préparation des jeux pour tenir compte du changement de platform qui renvoie les liens exacts du xml
     - Modification de la préparation des jeux, fenêtre visuelle indiquant à l'utilisateur l'état de tous les chemins et prise en compte de sa décision.
