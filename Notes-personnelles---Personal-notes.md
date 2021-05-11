@@ -44,13 +44,9 @@
  - Testé avec le dossier cheat code mauvais - Fonctionne
 
 ### Correctif
- - Bugfix: last Archive path doesn't exist
-- Bug fix: the extraction used a relative path instead of a hard link when you just changed the path in the configuration window.
 
 
 ### Todo
- - [x] Vérifier le lien vers les archives avant d'ouvrir la fenêtre pour choisir des archives
- - [x] Dossier Backup à créer quand on fait une sauvegarde sinon engendre une erreur
  - [ ] Check des droits des dossiers
  - [ ] Signaler quand l'écriture échoue
     * ok pour depackage
