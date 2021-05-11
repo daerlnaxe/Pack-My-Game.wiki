@@ -2,7 +2,7 @@ Welcome to the Pack-My-Game wiki!
 
 ## Current Versions (21/04/2021):
 - Pack-My-Game: Alpha 2.0.0.1 
-- Common PMG: XML: Alpha 1.0.0.1
+- Common PMG: XML: Alpha 1.0.0.2
 - UnPack-My-Game: Alpha 1.0.2.1
 
 ## Wiki:
