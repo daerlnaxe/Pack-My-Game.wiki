@@ -44,33 +44,12 @@
  - Testé avec le dossier cheat code mauvais - Fonctionne
 
 ### Correctif
- - Mise en place de sécurités pour la copie, vérifie qu'un dossier existe avant de récupérer les fichiers (au cas où l'utilisateur décide de poursuivre en dépit des mises en garde) 
- - Copie, sur le core si la copie n'est pas possible arrête l'injection du jeu.
- - Regroupement des modes folder et files pour le core
- - Mise en place de l'extraction 7zip (à tester)
- - Mise en place de l'injection directe (sans copie de jeux)
- - Détachement de la fonction d'injection pour permettre d'injecter uniquement, la fonction inject ancienne est renommée en export pour mieux correspondre.
- - Le mode d'injection est possible en folder ou archive
- - Bugfix: Sécurité pour empêcher un bug quand on ne choisit pas de fichier platform à injecter.
- - Système de configuration changé pour un système local json.
- - Modification du répertoire du travail
- - Liens relatifs
- - Titre plus numéro de version
- - Platform follow the platform entered in DPGame.json
- - Bugfix: prepare gdc, default value with string.empty was taken as real file.
 
 ### Todo
- - [x] Afficher sur la page de garde le dossier temporaire
- - [x] Afficher sur la page de garde le dossier vers LaunchBox.
- - [x] Passer en liens relatifs
- - [x] Changer le système de configuration
- - [x] Bug quand on appuie sur escape pour sortir de l'injection de plateforme
- - [ ] Editer le fichier xml pour changer la plateforme ? 
+ - [ ] Vérifier le lien vers les archives avant d'ouvrir la fenêtre pour choisir des archives
  - [ ] Check des droits des dossiers
  - [ ] Signaler quand l'écriture échoue
     * ok pour depackage
- - [ ] Changer le dossier temporaire
- - [x] Permettre de n'injecter que les données sans copie des fichiers.
  - [ ] General: DPGame maker: changer l'open file dialog par une fenêtre wpf de choix multiple
  - [ ] General: Nouvelle fenêtre de choix de fichier pour permettre une sélection multiple
     * Un menu à gauche
