@@ -1,4 +1,9 @@
 ## Versions:
+### 11/05/2021 PackMyGame: Beta 2.0.1.1
+- New relative link system.
+- Bugfix at the end to remove games packed from the available list
+- Bugfix at the end, clear selected games.
+
 ### 11/05/2021 PackMyGame: Beta 2.0.1.0
  - Added a method to extract a NBGame (xml datas with paths modified to just have the filenames).
  - BugFix: LaunchBox null.
