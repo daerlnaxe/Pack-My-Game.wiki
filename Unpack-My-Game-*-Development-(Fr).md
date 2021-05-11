@@ -1,5 +1,21 @@
 
 ### Versions
+## UnpackMyGame: Beta 1.0.2.0 (11/05/2021)
+- Mise en place de sécurités pour la copie, vérifie qu'un dossier existe avant de récupérer les fichiers (au cas où l'utilisateur décide de poursuivre en dépit des mises en garde) 
+ - Copie, sur le core si la copie n'est pas possible arrête l'injection du jeu.
+ - Regroupement des modes folder et files pour le core
+ - Mise en place de l'extraction 7zip (à tester)
+ - Mise en place de l'injection directe (sans copie de jeux)
+ - Détachement de la fonction d'injection pour permettre d'injecter uniquement, la fonction inject ancienne est renommée en export pour mieux correspondre.
+ - Le mode d'injection est possible en folder ou archive
+ - Bugfix: Sécurité pour empêcher un bug quand on ne choisit pas de fichier platform à injecter.
+ - Système de configuration changé pour un système local json.
+ - Modification du répertoire du travail
+ - Liens relatifs
+ - Titre plus numéro de version
+ - Platform follow the platform entered in DPGame.json
+ - Bugfix: prepare gdc, default value with string.empty was taken as real file.
+
 ## Unpack My Game: Alpha 1.0.1.1 (28/04/2021)
  - General: Debug activé sur le mode numéro 2.
  - General: Log mis en place.
