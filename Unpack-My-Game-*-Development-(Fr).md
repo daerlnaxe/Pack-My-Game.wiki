@@ -7,6 +7,7 @@
 - Bugfix: Backup folder creation
 - Bugfix: LastPath doesn't exist (put security on other tmp path too)
 
+
 ## UnpackMyGame: Beta 1.0.2.0 (11/05/2021)
 - Mise en place de sécurités pour la copie, vérifie qu'un dossier existe avant de récupérer les fichiers (au cas où l'utilisateur décide de poursuivre en dépit des mises en garde) 
  - Copie, sur le core si la copie n'est pas possible arrête l'injection du jeu.
@@ -22,6 +23,7 @@
  - Titre plus numéro de version
  - La plateforme suit la plateforme entrée dans DPGame.json
  - Bugfix: prepare gdc, la valeur de défaut vide était considérée comme un fichier.
+
 
 ## Unpack My Game: Alpha 1.0.1.1 (28/04/2021)
  - General: Debug activé sur le mode numéro 2.
@@ -46,6 +48,7 @@
  - Retrait du ".\" pour les chemins à la racine de LaunchBox
  - Modification de l'assign target pour tenir compte du fait que la plateforme n'est plus renvoyée avec des dossiers modifiés, mais avec les dossiers relatifs.
  - Prise en compte de l'option pour ne pas injecter les custom fields.
+
 
 ## Unpack My Game (Alpha) 1.0.1.0:
    - Réécriture du programme pour utiliser DPGame.json (cela trace les fichiers par défaut + l'application par défaut et les applications additionnelles).
