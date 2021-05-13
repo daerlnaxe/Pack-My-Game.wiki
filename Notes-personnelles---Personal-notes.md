@@ -43,10 +43,11 @@
  - Testé avec une plateforme de base (les données sont dans le dossier LaunchBox)
  - Testé avec le dossier cheat code mauvais - Fonctionne
 
-### Correctif
-
+### Correctif & Features
+- Nouveau module de traduction (json)
 
 ### Todo
+ - [ ] Vérifier que les librairies sont toutes disponibles sur github.
  - [ ] Check des droits des dossiers
  - [ ] Signaler quand l'écriture échoue
     * ok pour depackage
