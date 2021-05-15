@@ -18,6 +18,7 @@
 - Bugfix: PackMeRes encountered an error when cheat folder was not set. Security to check if folder exists before.
 - Bugfix: several
 - Translation core implanted.
+- Old translation system removed
 
 ### TODO:
 
