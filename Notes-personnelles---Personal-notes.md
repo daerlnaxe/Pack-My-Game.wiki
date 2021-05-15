@@ -21,6 +21,7 @@
 - Old translation system removed
 - Bugfix: packmeres, starting folder stayed in relative link if provider gave a relative link; conversion in hardlink now.
 - ArchiveName follow directory name, there was an error before.
+- Window signal if archive exists and give choice to trash or delete, destination
 
 ### TODO:
 
