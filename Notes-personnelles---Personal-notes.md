@@ -48,6 +48,7 @@
 
 ### Correctif & Features
 - Nouveau module de traduction (json)
+- Bugfixes: several removed, injection available
 
 ### Todo
  - [ ] Vérifier que les librairies sont toutes disponibles sur github.
