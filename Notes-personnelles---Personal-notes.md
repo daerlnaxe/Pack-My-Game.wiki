@@ -15,7 +15,9 @@
   * A part pour les vidéos (rapport avec ThemeVideo) on peut configurer si on conserve la structure. 
 
 ### Work In Progress:
-
+- Bugfix: PackMeRes encountered an error when cheat folder was not set. Security to check if folder exists before.
+- Bugfix: several
+- Translation core implanted.
 
 ### TODO:
 
