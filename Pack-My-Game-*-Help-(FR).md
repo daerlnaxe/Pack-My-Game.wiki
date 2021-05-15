@@ -17,3 +17,6 @@ Cette fonctionnalité va extraire les fichiers par défaut écrits dans le fichi
  - EBGame.xml: sauvegarde ~verbatim des données pour un jeu avec les chemins modifiés selon les fichiers retrouvés par l'algorithme (optionnel).
  - Infos.xml: sauvegarde des infos au sujet d'un jeu, telles que développeur, éditeur, titre, synopsis... (optionnel)
  - Struct.info: Arborescence visuelle de la structure, utile pour vérifier le contenu.
+
+## J'ai l'erreur "7zip NATIVE dll Missing, put dll to ... at the root of PackMyGame"
+7zip a besoin d'une dll native pour fonctionner. Il y en a une vieille ici dans le dossier "Additionnal Packages", ou vous pouvez en télécharger une [ici](https://www.7-zip.org/download.html). La 7z.dll que vous voyez à la racine de PackMyGame n'est pas une dll native, ne l'utilisez pas en la copiant dans le dossier requis, vous allez penser que c'est bon mais la compression va crasher.
