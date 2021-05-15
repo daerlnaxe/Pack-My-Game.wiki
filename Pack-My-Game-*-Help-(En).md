@@ -15,4 +15,5 @@ This feature will extract all default files written in the platform xml to be us
  - Infos.xml: backup of infos about the game, like developer, publisher, title, synopsis... (optional)
  - Struct.info: Visual tree of the structure, helpful to know the content.
 
-## I get the error "7zip NATIVE dll Missing, put dll to '/x64/7z.dll' or '/x86/7z.dll' at the root of PackMyGame"
+## I get the error "7zip NATIVE dll Missing, put dll to ... at the root of PackMyGame"
+ - 7zip needs a native dll to work. There is an old one here in the folder "Additionnal Packages", or you can download it [here](https://www.7-zip.fr/download.html). The 7z.dll you see at the root of PackMyGame is not a native dll, don't use it, you will think it's ok but compression will crash.
