@@ -14,3 +14,5 @@ This feature will extract all default files written in the platform xml to be us
  - EBGame.xml: ~verbatim backup of datas for a game with path modified according to files found by algorithm (optional).
  - Infos.xml: backup of infos about the game, like developer, publisher, title, synopsis... (optional)
  - Struct.info: Visual tree of the structure, helpful to know the content.
+
+## I get the error "7zip NATIVE dll Missing, put dll to '/x64/7z.dll' or '/x86/7z.dll' at the root of PackMyGame"
