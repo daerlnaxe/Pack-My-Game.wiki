@@ -1,5 +1,25 @@
 ## Versions:
 ### 17/05/2021 PackMyGame: Beta 2.0.2.0
+- Bugfix: PackMeRes encountered an error when cheat folder was not set. Security to check if folder exists before.
+- Bugfix: several
+- Translation core implanted.
+- Old translation system removed
+- Bugfix: packmeres, starting folder stayed in relative link if provider gave a relative link; conversion in hardlink now.
+- ArchiveName follow directory name, there was an error before.
+- Window signal if archive exists and give choice to trash or delete, destination
+- Modifications of the files search algorithms
+    * Setting up securities for the research on images directory
+    * Setting up securities for "predict" files research
+    * All medias with the id key is accepted, instead of have title-key.extension structure
+- Setting up a new window to preview files that will be copy
+    * Setting up system to find more files
+    * Images are now supported with a visual list to see thumbnails
+    * Two list are availables for each category, the files already found by previous algorithms and files found by your keywords.
+    * Research can be controled by 3 gestures, ctrl+f to reset textbos and give focus, ctrl+g to launch research, ctrl+R to reset keywords, With enter you add keywords.
+    * Little core on research removes useless word on title to keep only the most important words (like of, in, the, le, la, les, no for japan)
+- Bugfix: PackMeRes, open tmp folder could not open the directory because of a comma in the path.
+- Bugfix: PackMeRes, open cheat code with the embedded editor.
+- Feature: 3 Gestures to control research.
 
 ### 11/05/2021 PackMyGame: Beta 2.0.1.1
 - New relative link system.
