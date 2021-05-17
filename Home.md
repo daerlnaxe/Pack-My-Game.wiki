@@ -28,7 +28,7 @@ Welcome to the Pack-My-Game wiki!
 
 ### Developper part
 ### Credits:
- - PackMyGame : Alexandre CODOUL aka Daerlnaxe or Axenn.
+ - PackMyGame/UnpackMyGame/Libraries : Alexandre CODOUL aka Daerlnaxe or Axenn.
  - 7Zip: Igor Pavlov.
  - SevenZip: Markovtsev Vadim.
 
