@@ -8,17 +8,25 @@
 - ArchiveName suit le nom du dossier, il y avait une erreur avant.
 - Window signale si l'archive existe et donne le choix de jeter à la poubelle ou effacer, l'ancienne archive.
 - Mise en place d'un système avec plusieurs possibilités de recherche de noms de fichier, mode strict.
-- Modifications des algorithmes de recherche de fichier
-- Sécurités pour la recherche sur les dossier d'images (sécurité sur le path, sécurité sur le répertoire)
-- Sécurités pour predict (sécurité sur le path, sécurité pour le répertoire)
 - Retrait de la méthode servant d'interface avec predict pour récupérer les cheats codes.
 - Tout media dont le nom comporte la clé ID du jeu est récupéré
 - Feature: Nouvelle fenêtre pour prévisualiser les fichiers avant la copie. Dispose d'une recherche intégrée (PackMePrev)
 - Bugfix: PackMeRes, l'ouverture du dossier temporaire pouvait ne pas fonctionner si le chemain avait une virgule dans sa structure.
 - Bugfix: PackMeRes, ouvrir les cheats codes avec l'éditeur intégré.
-- Feature: PackMePrev support des images.
-- Feature: 3 Gestures pour contrôler la recherche
+- Modifications de l'algorithme de recherche des fichiers
+    * Mise en place de sécurités pour la recherche dans les dossiers images
+    * Mise en place de sécurités pour la recherche de fichiers "predict"
+    * Tous les médias qui ont la clé id sont acceptés au lieu de ne prendre que ceux qui ont la structure title-key.extension
+- Setting up a new window to preview files that will be copy
+    * Setting up system to find more files
+    * Images are now supported with a visual list to see thumbnails
+    * Two list are availables for each category, the files already found by previous algorithms and files found by your keywords.
+    * 3 Gestures pour contrôler la recherche, ctrl+f pour reset la textbox et lui donner le focus, ctrl+g pour lancer la recherche, ctrl+R pour reset les mots clés, avec "Entrer" vous ajoutez les mots clés.
+    * Petit core sur la recherche enlève les mots inutiles du titre pour ne conserver que les mots clés importants (comme of, in, the, le, la, les, no for japan)
+    * Support des images avec prévisualisation
+    * Les onglets se colorent selon les résultats. Rouge si l'algorithme de base n'a pas trouvé de fichier, bleu si vos recherches ramènent des résultats dans cette catégorie.
 
+![PackMe-Prev](https://github.com/daerlnaxe/Pack-My-Game/blob/master/Screenshots/PackMyGame/PackeMePrev.png)
 
 ### 11/05/2021 PackMyGame: Beta 2.0.1.1
 - Nouveau system de liens relatifs.
