@@ -33,9 +33,11 @@
 - Sécurités pour predict (sécurité sur le path, sécurité pour le répertoire)
 - Retrait de la méthode servant d'interface avec predict pour récupérer les cheats codes.
 - Tout media dont le nom comporte la clé ID du jeu est récupéré
-- New window to preview files before to copy with research
+- Feature: New window to preview files before to copy with research
 - Bugfix: PackMeRes, open tmp folder could not open the directory because of a comma in the path.
 - Bugfix: PackMeRes, open cheat code with the embedded editor.
+- Feature: PackMePrev support windows
+- Feature: 3 Gestures to control research.
 
 
 ### TODO:
