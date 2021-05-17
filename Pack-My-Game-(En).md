@@ -17,7 +17,7 @@
  - Verification by md5 hash during copy, ask you if same name but different size or hash
  - Compression in zip or 7zip
  - Hash file that keeps the value for your archive, you can always know if your archives are ok if you need to copy them on another hdd.
- 
+ - Easy way to translate application by xml files, thanks to a language core embedded. No need to recompile. 
 
 
 
