@@ -3,7 +3,7 @@
 ## Protocole de tests (17/05/2021)
 - Test with a rooted game: perfect
 - Test with a game using relative links with the structure like (x:\Main Folder\[categ]\[System Name]): perfect
-
+- Test sur collection personnelle (en cours)
 
 ## Notes
 - Vérification dès le début de l'état des liens du jeu.
