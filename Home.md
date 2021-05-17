@@ -37,3 +37,4 @@ Welcome to the Pack-My-Game wiki!
 - PackMyGame doesn't promote piracy, you must possess the original of the game you want to pack.
 - The purpose of PackMyGame is ONLY to help users to keep a backup of their original games.
 - PackMyGame cannot be held responsible for another usage.
+- The App is totally free, i give to no one the permission to earn money even to give help to use it.
