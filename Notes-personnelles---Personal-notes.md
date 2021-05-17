@@ -20,24 +20,7 @@
   * A part pour les vidéos (rapport avec ThemeVideo) on peut configurer si on conserve la structure. 
 
 ### Work In Progress:
-- Bugfix: PackMeRes encountered an error when cheat folder was not set. Security to check if folder exists before.
-- Bugfix: several
-- Translation core implanted.
-- Old translation system removed
-- Bugfix: packmeres, starting folder stayed in relative link if provider gave a relative link; conversion in hardlink now.
-- ArchiveName follow directory name, there was an error before.
-- Window signal if archive exists and give choice to trash or delete, destination
-- Mise en place d'un système avec plusieurs possibilités de recherche de noms de fichier, mode strict.
-- Modifications des algorithmes de recherche de fichier
-- Sécurités pour la recherche sur les dossier d'images (sécurité sur le path, sécurité sur le répertoire)
-- Sécurités pour predict (sécurité sur le path, sécurité pour le répertoire)
-- Retrait de la méthode servant d'interface avec predict pour récupérer les cheats codes.
-- Tout media dont le nom comporte la clé ID du jeu est récupéré
-- Feature: New window to preview files before to copy with research
-- Bugfix: PackMeRes, open tmp folder could not open the directory because of a comma in the path.
-- Bugfix: PackMeRes, open cheat code with the embedded editor.
-- Feature: PackMePrev support windows
-- Feature: 3 Gestures to control research.
+
 
 
 ### TODO:
