@@ -1,4 +1,25 @@
 ## Versions:
+### 17/05/2021 PackMyGame: Beta 2.0.2.0
+- Bugfix: PackMeRes rencontrait une erreur quanf un dossier de cheats n'était pas enregistré. Sécurité pour vérifier que le dossier existe avant.
+- Bugfix: Plusieurs...
+- Module de traduction implanté: basé en json.
+- Anciens système de traduction enlevé.
+- Bugfix: packmeres, dossier de démarrage était resté en lien relatif, si la plateforme donnait un lien relatif; conversion en hardlink maintenant.
+- ArchiveName suit le nom du dossier, il y avait une erreur avant.
+- Window signale si l'archive existe et donne le choix de jeter à la poubelle ou effacer, l'ancienne archive.
+- Mise en place d'un système avec plusieurs possibilités de recherche de noms de fichier, mode strict.
+- Modifications des algorithmes de recherche de fichier
+- Sécurités pour la recherche sur les dossier d'images (sécurité sur le path, sécurité sur le répertoire)
+- Sécurités pour predict (sécurité sur le path, sécurité pour le répertoire)
+- Retrait de la méthode servant d'interface avec predict pour récupérer les cheats codes.
+- Tout media dont le nom comporte la clé ID du jeu est récupéré
+- Feature: Nouvelle fenêtre pour prévisualiser les fichiers avant la copie. Dispose d'une recherche intégrée (PackMePrev)
+- Bugfix: PackMeRes, l'ouverture du dossier temporaire pouvait ne pas fonctionner si le chemain avait une virgule dans sa structure.
+- Bugfix: PackMeRes, ouvrir les cheats codes avec l'éditeur intégré.
+- Feature: PackMePrev support des images.
+- Feature: 3 Gestures pour contrôler la recherche
+
+
 ### 11/05/2021 PackMyGame: Beta 2.0.1.1
 - Nouveau system de liens relatifs.
 - Bugfix: A la fin enlève les jeux packés de la liste de jeux disponibles.
