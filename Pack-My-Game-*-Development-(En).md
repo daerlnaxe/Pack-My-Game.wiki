@@ -1,4 +1,6 @@
 ## Versions:
+### 17/05/2021 PackMyGame: Beta 2.0.2.0
+
 ### 11/05/2021 PackMyGame: Beta 2.0.1.1
 - New relative link system.
 - Bugfix at the end to remove games packed from the available list
