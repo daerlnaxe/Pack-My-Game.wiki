@@ -1,5 +1,6 @@
 Welcome to the Pack-My-Game wiki!
 
+
 ## Current Versions (11/05/2021):
 - Common PMG: Beta 1.0.0.2
 - Common Graph: Beta 1.0.0.1
@@ -29,3 +30,9 @@ Welcome to the Pack-My-Game wiki!
 ### Credits:
  - 7Zip: Igor Pavlov
  - SevenZip: Markovtsev Vadim
+
+
+## Notes:
+- All game names, system names mentionned in screenshots are the property of the societies that have the copyrights.
+- PackMyGame doesn't promote piracy, you must possess the original of the game you want to pack.
+- The purpose of PackMyGame is ONLY to help users to keep a backup of their original games.
